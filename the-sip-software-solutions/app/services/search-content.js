@@ -17,7 +17,7 @@ export const serviceSearchContent = {
       ["Service pages that answer customer questions", "A useful service page explains the work you take on, where you provide it, what a customer should expect, and how to request the next step. A home services website may need project photos and an estimate request, while an advisory business may need a clear explanation of its process and a consultation link. We organize the content around your actual services rather than copying the same text across city pages."],
       ["Build search foundations into the launch", "We plan descriptive page titles, headings, internal links, and service-area copy around the services you actually provide. Launch checks cover crawl access, canonical URLs, the sitemap, and contact paths. These foundations help search engines understand your site. Basic Google and local SEO upkeep continues with the website plan. Advanced local SEO is a custom quote."],
       ["Redesign without losing useful pages", "For an existing website, we review the current URLs, service content, and available Search Console data before planning changes. Useful pages can keep their addresses; if a URL must change, the scope should include a permanent redirect and updates to internal links and the sitemap. We also review contact paths so customers can still reach you after launch."],
-      ["Know the scope before you start", "The website plan is $85/mo with no setup fee, no contract, cancel anytime. It includes the custom website, hosting, a free domain for the first year, basic Google and local SEO upkeep, and support. Up to 3 changes a month are included, then $75/hr. Your written proposal confirms the page list, content responsibilities, revisions, and launch requirements. Odoo Start and Odoo Business are set packages. Other CRM work, AI automation, and advanced local SEO are custom quotes."],
+      ["Know the scope before you start", "The website plan is $85/mo with no setup fee, no contract, cancel anytime. It includes the custom website, hosting, a free domain for the first year, basic Google and local SEO upkeep, and support. Up to 3 changes a month are included, then $75/hr. Your written proposal confirms the page list, content responsibilities, revisions, and launch requirements. Sip Office Starter and Sip Office Pro are set packages. Other CRM work, AI automation, and advanced local SEO are custom quotes."],
     ],
     links: ["local-seo", "google-business-profile", "website-care"],
   },
@@ -82,7 +82,7 @@ export const serviceSearchContent = {
   "crm-integrations": {
     title: "CRM Integration Services in Jackson, MS",
     heading: "CRM integration services in Jackson, MS",
-    description: "CRM integration services in Jackson, MS. Odoo Start is $499 setup plus $79/mo support. Odoo Business is $1,250 setup plus $149/mo support. You hold your own Odoo license, so Odoo fees are separate. Salesforce and other API work are quoted after a free consult.",
+    description: "CRM integration services in Jackson, MS. Sip Office Starter is $499 setup plus $79/mo support. Sip Office Pro is $1,250 setup plus $149/mo support. Built on Odoo; you own your license, and Odoo's own fees are separate. Salesforce and other API work are quoted after a free consult.",
     sections: [
       ["A connection for the CRM you already use", [
         "Small businesses in Jackson, Ridgeland, Madison, Flowood, Brandon, Pearl, and Clinton often take an estimate on the website and then retype the same details into a customer record. CRM integration services in Jackson, MS close that gap for the CRM or scheduling platform you already use.",
@@ -108,13 +108,13 @@ export const serviceSearchContent = {
         ],
       ]],
       ["How pricing works", [
-        "Odoo Start is CRM on Odoo’s free app: $499 setup and $79/mo support. Odoo Business adds invoicing and scheduling for about 2 users: $1,250 setup and $149/mo support. You hold your own Odoo license, so Odoo fees are separate.",
+        "Sip Office Starter is one place to track leads and customers: $499 setup and $79/mo support. Sip Office Pro puts leads, invoicing, and scheduling together: $1,250 setup and $149/mo support. Built on Odoo; you own your license, and Odoo's own fees are separate.",
         "Other CRM work, including Salesforce and API syncs, is a custom quote after a free consult call. That quote can include the compatibility review, the agreed field mapping, the form or scheduling connection, duplicate handling where the platform supports it, testing of successful and failed transfers, and the handoff.",
         "The consult call is free, and it does not obligate you to buy. Bring the tools you use today, a sample of the inquiry you want to capture, and the person who should be notified when a record is created or updated.",
       ]],
       ["B2B CRM integration in Mississippi", [
         "Some Mississippi businesses sell to other businesses. An advisor, a consultant, or a service company may take an inquiry from a website form or a scheduled call and then retype it into the CRM the sales process already uses. B2B CRM integration connects that path so the record is created or updated and the right person is notified.",
-        "The tools are still the ones you already use. We verify that the CRM or scheduling platform supports the connection and that your account has the required access before we commit. Salesforce and API syncs between more than one system remain larger custom work, quoted after a free consult. Odoo Start and Odoo Business are the set packages when Odoo is the system you want.",
+        "The tools are still the ones you already use. We verify that the CRM or scheduling platform supports the connection and that your account has the required access before we commit. Salesforce and API syncs between more than one system remain larger custom work, quoted after a free consult. Sip Office Starter and Sip Office Pro are the set packages. Built on Odoo; you own your license, and Odoo's own fees are separate.",
         "The written scope names the platforms, the customer fields, and how duplicates are handled when the platform allows it. You keep ownership of the CRM account. The integration does not promise a number of new accounts or a search ranking.",
       ]],
     ],
