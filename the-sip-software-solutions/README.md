@@ -101,15 +101,15 @@ We combine modern web design with practical business strategy to create websites
 
 ---
 
-## 💳 Website Care Plans
+## 💳 Website plan
 
-Choose the level of ongoing support your business needs.
+One subscription replaces the old one-time packages and care tiers.
 
 | Plan | Price | Includes |
 |------|-------|----------|
-| 🟢 **Starter** | **$79/month** | Hosting · Security Updates · Weekly Backups |
-| 🔵 **Growth** | **$149/month** | Everything in Starter + Content Updates · SEO Monitoring · Monthly Reports |
-| 🟣 **Premium** | **$299/month** | Everything in Growth + Priority Support · Landing Pages · Performance Optimization |
+| **Website plan** | **$99/month** | Custom website build · Hosting · Free domain for the first year · Small monthly edits · Basic Google and local SEO upkeep · Support. No setup fee. 12-month commitment. |
+
+Optional add-ons are priced by custom quote, with no published dollar amount: Odoo business apps setup (CRM, invoicing, booking), CRM integrations, AI automation, and advanced local SEO and Google Business Profile growth.
 
 ---
 

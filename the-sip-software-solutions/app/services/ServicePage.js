@@ -79,7 +79,7 @@ export default function ServicePage({ slug }) {
       </section>}
       <div className="case-grid"><h2>Is this a good fit?</h2><p>{service.fit}</p></div>
       {slug === "website-care" && <section className="care-plan-comparison" aria-labelledby="care-plans-title">
-        <h2 id="care-plans-title">Choose your <em>monthly plan.</em></h2>
+        <h2 id="care-plans-title">Care with the <em>website plan.</em></h2>
         <div className="service-catalog">{carePlans.map(plan => <article key={plan.slug}>
           <h3><Link href={serviceHref(plan.slug)}>{plan.title}</Link></h3>
           <p className="catalog-price"><strong>{plan.price}</strong><span>{plan.unit}</span></p>

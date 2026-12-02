@@ -40,48 +40,48 @@ const exampleSites = [
 ];
 
 const packages = [
-  [
-    "Professional Presence",
-    "$750",
-    "A considered first step online.",
-    [
-      "Professional website design",
-      "Mobile responsive layouts",
-      "Up to 5 pages & service-area content",
-      "Contact form, basic SEO & analytics",
-      "Launch training · typically 2–3 weeks",
+  {
+    title: "Odoo & CRM",
+    price: "Quote",
+    suffix: "",
+    note: "Custom quote",
+    eyebrow: "Optional add-on",
+    description: "Business apps and connections, scoped to the tools you use.",
+    items: ["Odoo CRM, invoicing, and booking", "CRM integrations", "Scoped after a free consult", "No published dollar amount"],
+    href: "/services/crm-integrations",
+  },
+  {
+    title: "Website plan",
+    price: "$99",
+    suffix: "/mo",
+    note: "No setup fee",
+    eyebrow: "12-month commitment",
+    description: "A custom website, hosting, and the care that keeps it current.",
+    items: [
+      "Custom website build",
+      "Hosting and support",
+      "Free domain for the first year",
+      "Small monthly edits and updates",
+      "Basic Google and local SEO upkeep",
     ],
-  ],
-  [
-    "Business Growth System",
-    "$1,500",
-    "A website with a better inquiry process.",
-    [
-      "Everything in Professional Presence",
-      "Up to 10 pages, including service pages",
-      "Local SEO & eligible Google Profile setup",
-      "Estimate form & inquiry acknowledgment",
-      "Owner notifications & basic lead tracking",
-      "Conversion tracking · typically 3–5 weeks",
-    ],
-  ],
-  [
-    "Custom Business Systems",
-    "$4,500",
-    "Built around your next big idea.",
-    [
-      "Custom websites, applications & portals",
-      "Advanced integrations",
-      "Customer dashboards & approved AI tools",
-      "Workflow automation & reporting",
-      "Training & documented handoff",
-    ],
-  ],
+    href: "/services/website-design",
+    featured: true,
+  },
+  {
+    title: "AI & local SEO",
+    price: "Quote",
+    suffix: "",
+    note: "Custom quote",
+    eyebrow: "Optional add-on",
+    description: "Automation and deeper local search work, quoted to the job.",
+    items: ["AI automation", "Advanced local SEO", "Google Business Profile growth", "Scoped after a free consult"],
+    href: "/services/ai-automation",
+  },
 ];
 const homeFaqs = [
             [
-              "What is included in a $750 website?",
-              "Professional Presence starts at $750 for up to five custom pages with responsive layouts, service content, a contact form, and basic SEO setup. The written proposal confirms your page list, content responsibilities, and revisions. Hosting, domain registration, and ongoing care are separate unless included.",
+              "What is included for $99/mo?",
+              "The website plan is $99/mo with no setup fee and a 12-month commitment. It includes a custom website build, hosting, a free domain for the first year, small monthly edits and updates, basic Google and local SEO upkeep, and support. Your proposal confirms the page list, content responsibilities, and revisions.",
             ],
             [
               "What is the difference between web design and web development?",
@@ -89,7 +89,7 @@ const homeFaqs = [
             ],
             [
               "Do you do website development in Jackson, MS?",
-              "Yes. Web design plans the layout, navigation, and how your services are presented. Web development builds that plan into working pages, forms, and links. Both are part of a Jackson website project. The starting package is $750 for up to five pages, with the page list confirmed in your proposal.",
+              "Yes. Web design plans the layout, navigation, and how your services are presented. Web development builds that plan into working pages, forms, and links. Both are part of a Jackson website project. The website plan is $99/mo with no setup fee, on a 12-month commitment, and the page list is confirmed in your proposal.",
             ],
             [
               "Can you redesign my existing website?",
@@ -105,11 +105,11 @@ const homeFaqs = [
             ],
             [
               "Do you offer support after launch?",
-              "Yes. Monthly care plans are available for hosting, maintenance, content updates, and ongoing SEO support depending on the plan.",
+              "Yes. Support, hosting, small monthly edits, and basic Google and local SEO upkeep are included in the $99/mo plan. Advanced work is a custom quote.",
             ],
           ];
-const homeTitle = "Web Design Jackson, MS | Websites from $750 | The Sip Web Studio";
-const homeDescription = "Custom web design and web development for Jackson, MS small businesses. Mobile-friendly websites, redesigns, and SEO foundations. Projects start at $750.";
+const homeTitle = "Web Design Jackson, MS | Websites $99/mo | The Sip Web Studio";
+const homeDescription = "Custom web design and web development for Jackson, MS small businesses. Mobile-friendly websites, redesigns, and SEO foundations. Websites are $99/mo with no setup fee.";
 const websiteServices = [
   ["Custom website design", "Plan your pages, navigation, typography, and images around your services. Give visitors a clear explanation of your business and an easy path to request an estimate.", "Website development in Jackson, MS", "#website-process"],
   ["Web development", "Turn the design into a working website with responsive layouts, service pages, and contact forms. Review page delivery, navigation, and the inquiry process before launch.", "Explore web development", "#included"],
@@ -147,7 +147,7 @@ export default function Home() {
             Custom website design, web development, and website redesign for Jackson small businesses. Give customers clear service information, a mobile-friendly experience, and a straightforward way to contact you.
           </p>
           <p>
-            Work directly with Wes from page planning and design through development and launch. Website projects start at $750 for up to five pages, with a written scope covering content, revisions, and handoff.
+            Work directly with Wes from page planning and design through development and launch. The website plan is $99/mo with no setup fee: a custom website, hosting, a free domain for the first year, small monthly edits, basic Google and local SEO upkeep, and support, on a 12-month commitment.
           </p>
           <div className="actions">
             <a className="button" href="#contact">
@@ -234,7 +234,7 @@ export default function Home() {
             </h2>
           </div>
           <p>
-            Explore website design, local search support, and care plans. If a website inquiry should create a customer record instead of another copy-and-paste task, see our <Link href="/services/crm-integrations">CRM integration services in Jackson, MS</Link>. For after-hours questions, missed calls, and follow-up, see <Link href="/services/ai-automation">AI automation for small businesses in Jackson, MS</Link>.
+            Explore website design, local search support, and the care included with the website plan. If a website inquiry should create a customer record instead of another copy-and-paste task, see our <Link href="/services/crm-integrations">CRM integration services in Jackson, MS</Link>. For after-hours questions, missed calls, and follow-up, see <Link href="/services/ai-automation">AI automation for small businesses in Jackson, MS</Link>.
           </p>
         </div>
         <div className="services-grid">
@@ -253,7 +253,7 @@ export default function Home() {
           ))}
         </div>
       </section>
-      <section className="quick-start section wrap"><div className="section-heading"><div><p className="eyebrow">Start with one improvement</p><h2>Small step.<br /><em>Useful change.</em></h2></div><p>You do not need a full website project to get started. These one-time services solve a specific problem.</p></div><div className="pricing-grid">{[["Google Business Profile", "$299", "Accurate details, services, photos, and verification guidance.", "google-business-profile"], ["Lead capture & follow-up", "$399", "One estimate form, a lead log, owner email, and customer acknowledgment.", "lead-capture"], ["Local Visibility Boost", "$499", "An SEO audit, eligible profile optimization, and improvements to 2 pages.", "local-seo"]].map(([title, price, description, slug]) => <article key={slug}><p className="eyebrow">One-time setup</p><h3>{title}</h3><p className="price">{price}</p><p>{description}</p><div className="actions"><Link className="text-link" href={`/services/${slug}`}>See what’s included ↗</Link></div></article>)}</div><p className="small service-intro">External software and larger integrations are additional. <Link className="text-link" href="/services">Browse all services, including reviews, booking, and AI ↗</Link></p></section>
+      <section className="quick-start section wrap"><div className="section-heading"><div><p className="eyebrow">Optional add-ons</p><h2>Small step.<br /><em>Useful change.</em></h2></div><p>The website plan is $99/mo. These add-ons are priced by custom quote, with no dollar amount on the site: Odoo business apps, CRM integrations, AI automation, and advanced local SEO and Google Business Profile growth.</p></div><div className="pricing-grid">{[["Odoo business apps", "Quote", "CRM, invoicing, and booking, scoped to the apps you need.", "crm-integrations"], ["AI automation", "Quote", "A website assistant, missed-call follow-up, and owner training.", "ai-automation"], ["Advanced local SEO", "Quote", "Google Business Profile growth and local SEO beyond basic upkeep.", "local-seo"]].map(([title, price, description, slug]) => <article key={slug}><p className="eyebrow">Custom quote</p><h3>{title}</h3><p className="price">{price}</p><p>{description}</p><div className="actions"><Link className="text-link" href={`/services/${slug}`}>See what’s included ↗</Link></div></article>)}</div><p className="small service-intro">Basic Google and local SEO upkeep is included in the website plan. <Link className="text-link" href="/services">Browse all services, including reviews, booking, and AI ↗</Link></p></section>
       <section id="portfolio" className="work-section section">
         <div className="wrap">
           <div className="section-heading">
@@ -441,47 +441,45 @@ export default function Home() {
               </h2>
             </div>
             <p>
-              Every project is different. These starting prices help you plan;
-              your proposal will reflect the scope we agree on together.
+              One website plan. No setup fee. Add-ons are quoted for the
+              work you actually need.
             </p>
           </div>
           <div className="pricing-grid">
-            {packages.map(([t, p, d, items], i) => (
-              <article className={i === 1 ? "featured" : ""} key={t}>
-                <p className="eyebrow">
-                  {i === 1 ? "For growing businesses" : "Business package"}
-                </p>
-                <h3>{t}</h3>
-                <p>{d}</p>
+            {packages.map((plan) => (
+              <article className={plan.featured ? "featured" : ""} key={plan.title}>
+                <p className="eyebrow">{plan.eyebrow}</p>
+                <h3>{plan.title}</h3>
+                <p>{plan.description}</p>
                 <p className="price">
-                  {p}
-                  <small>+</small>
+                  {plan.price}
+                  {plan.suffix ? <small>{plan.suffix}</small> : null}
                 </p>
-                <p className="small">Starting price</p>
+                <p className="small">{plan.note}</p>
                 <ul>
-                  {items.map((item) => (
+                  {plan.items.map((item) => (
                     <li key={item}>{item}</li>
                   ))}
                 </ul>
                 <a className="button" href="#contact">
                   Request a free growth review ↗
                 </a>
-                <Link className="text-link package-details" href={`/services/${["website-design", "business-growth-system", "custom-business-systems"][i]}`}>
+                <Link className="text-link package-details" href={plan.href}>
                   Read the full package details ↗
                 </Link>
               </article>
             ))}
           </div>
-          <p className="small service-intro">Starting prices reflect a defined scope, not a fixed quote for every project. Hosting, messaging, CRM, and AI usage costs are separate. No guaranteed leads or rankings. A written scope and upfront payment are required before development.</p>
+          <p className="small service-intro">The website plan is $99/mo for 12 months, with no setup fee. It includes the custom website, hosting, a free domain for the first year, small monthly edits, basic Google and local SEO upkeep, and support. Odoo, CRM integrations, AI automation, and advanced local SEO are custom quotes. No guaranteed leads or rankings. A written scope is confirmed before development.</p>
           <div className="care-row">
             <div>
               <h3>A little care goes a long way.</h3>
               <p>
-                Monthly support: Essential Care $99/month · Business Care $199/month · Local Growth $499/month. Defined update time and clear monthly deliverables.
+                Included every month: hosting, small edits and updates, basic Google and local SEO upkeep, and support. The first year of the domain is included.
               </p>
             </div>
             <Link className="text-link" href="/services/website-care">
-              Compare care plans ↗
+              See what’s included ↗
             </Link>
           </div>
         </div>

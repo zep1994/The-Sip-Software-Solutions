@@ -10,14 +10,14 @@ export const serviceSearchContent = {
   "website-design": {
     title: "Website Design in Jackson, MS | Web Development",
     heading: "Website design & development in Jackson, MS",
-    description: "Custom website design, web development, and redesigns for Jackson, MS small businesses. Responsive sites with SEO foundations. Projects start at $750.",
+    description: "Custom website design, web development, and redesigns for Jackson, MS small businesses. Responsive sites with SEO foundations. Websites are $99/mo with no setup fee.",
     sections: [
       ["Custom website design for your business", "Your website design should make your services easy to understand before a visitor picks up the phone. We plan the page layout, navigation, typography, colors, and use of your real images around your business. The page list can include a homepage, service pages, an about page, project examples, and contact information, with the final scope agreed before design begins."],
       ["Web development that turns the design into working pages", "Development brings the approved design and content together in a responsive website. We build layouts for phones and larger screens, connect the agreed contact form, organize internal links, and configure page metadata. Before launch, we review navigation, image delivery, form behavior, and the customer’s path from reading a service page to making an inquiry. Portals, booking tools, and software integrations require their own defined scope."],
       ["Service pages that answer customer questions", "A useful service page explains the work you take on, where you provide it, what a customer should expect, and how to request the next step. A home services website may need project photos and an estimate request, while an advisory business may need a clear explanation of its process and a consultation link. We organize the content around your actual services rather than copying the same text across city pages."],
-      ["Build search foundations into the launch", "We plan descriptive page titles, headings, internal links, and service-area copy around the services you actually provide. Launch checks cover crawl access, canonical URLs, the sitemap, and contact paths. These foundations help search engines understand your site; ongoing local SEO is a separate scope."],
+      ["Build search foundations into the launch", "We plan descriptive page titles, headings, internal links, and service-area copy around the services you actually provide. Launch checks cover crawl access, canonical URLs, the sitemap, and contact paths. These foundations help search engines understand your site. Basic Google and local SEO upkeep continues with the website plan. Advanced local SEO is a custom quote."],
       ["Redesign without losing useful pages", "For an existing website, we review the current URLs, service content, and available Search Console data before planning changes. Useful pages can keep their addresses; if a URL must change, the scope should include a permanent redirect and updates to internal links and the sitemap. We also review contact paths so customers can still reach you after launch."],
-      ["Know the scope before you start", "Professional Presence starts at $750 for up to five pages, with a typical two-to-three-week timeline. Your written proposal confirms content responsibilities, revisions, launch requirements, and any separate hosting or support costs. Larger websites and connected systems receive their own scope."],
+      ["Know the scope before you start", "The website plan is $99/mo with no setup fee and a 12-month commitment. It includes the custom website, hosting, a free domain for the first year, small monthly edits, basic Google and local SEO upkeep, and support. Your written proposal confirms the page list, content responsibilities, revisions, and launch requirements. Odoo, CRM, AI automation, and advanced local SEO are custom quotes."],
     ],
     links: ["local-seo", "google-business-profile", "website-care"],
   },
@@ -28,7 +28,7 @@ export const serviceSearchContent = {
     sections: [
       ["Start with your actual search visibility", "We review available Google Search Console data, indexed pages, and the searches relevant to your services. A Jackson business serving nearby communities needs accurate service-area information and useful service pages. We prioritize gaps in your existing site before recommending additional pages."],
       ["Connect your website and local presence", "Your website, eligible Google Business Profile, and genuine directory listings should describe the same business with consistent contact details. We review your services, profile categories, and customer contact paths using information you approve. Serving Madison, Ridgeland, Brandon, Flowood, Pearl, or Clinton does not require a separate storefront or a copied page for each city."],
-      ["Choose one-time setup or ongoing work", "The Local Visibility Boost is a one-time audit and setup service. Local Growth provides ongoing monthly improvements and care under a separate agreement. Your proposal defines the pages, profile work, access, and reporting included so you can choose the level of support your business needs."],
+      ["Basic upkeep and advanced local SEO", "Basic Google and local SEO upkeep is included in the $99/mo website plan. Advanced local SEO and Google Business Profile growth are an optional add-on, priced by custom quote. Your proposal defines the pages, profile work, access, and reporting included so you can see what the plan covers and what would be quoted."],
       ["Measure inquiries as well as rankings", "Search impressions, clicks, and relevant query trends help guide the next improvement. Where tracking is available, we also review qualified inquiries. Organic website results and Google Maps visibility are different surfaces; results vary by search and location, and no position or timeline is guaranteed."],
       ["Ridgeland and Madison businesses", [
         "A business based in Ridgeland or Madison often serves customers across Madison County and into Jackson. The local SEO work uses that real service area. We review the website pages that name your services and the communities you cover, and we compare them with an eligible Google Business Profile.",
@@ -82,7 +82,7 @@ export const serviceSearchContent = {
   "crm-integrations": {
     title: "CRM Integration Services in Jackson, MS",
     heading: "CRM integration services in Jackson, MS",
-    description: "CRM integration services in Jackson, MS. Connect inquiries to the CRM you already use. Starting at $750 flat. Larger Salesforce or API work is quoted after a free consult.",
+    description: "CRM integration services in Jackson, MS. Connect inquiries to the CRM you already use. Priced by custom quote. Odoo, Salesforce, and API work are quoted after a free consult.",
     sections: [
       ["A connection for the CRM you already use", [
         "Small businesses in Jackson, Ridgeland, Madison, Flowood, Brandon, Pearl, and Clinton often take an estimate on the website and then retype the same details into a customer record. CRM integration services in Jackson, MS close that gap for the CRM or scheduling platform you already use.",
@@ -92,7 +92,7 @@ export const serviceSearchContent = {
       ["Which systems a project can include", [
         "The starting point is your current CRM or scheduling platform, plus the website form or booking path that collects the inquiry. We do not keep a public menu of every product name. A connection depends on the account you have and on whether that tool supports the transfer.",
         "Before any build, we verify that the tools support a suitable integration and that your account has the required access. The written scope then names the platforms and the customer fields that will move. If a tool cannot support the transfer, we say so before you commit.",
-        "Salesforce is handled as larger custom or multi-system work. API syncs that move records between more than one system are handled the same way. That work gets a flat quote after a free consult call. It is not automatically included in the starting CRM setup.",
+        "Salesforce is handled as larger custom or multi-system work. API syncs that move records between more than one system are handled the same way. That work is a custom quote after a free consult call. It is not assumed in a smaller CRM connection.",
         "An older customer list can be reviewed for migration only after we see the records, the format, and the permissions. Migration is scoped separately from the setup that keeps new inquiries in sync.",
       ]],
       ["How a CRM integration proceeds", [
@@ -108,13 +108,13 @@ export const serviceSearchContent = {
         ],
       ]],
       ["How pricing works", [
-        "Starting at $750 for a flat CRM setup. That starting project follows the scope on this page: the compatibility review, the agreed field mapping, the form, CRM, or scheduling connection, duplicate handling and approval rules where the platform supports them, testing of successful and failed transfers, and the handoff.",
-        "Larger custom or multi-system work, including Salesforce and API syncs, gets a flat quote after a free consult call. The quote is a single project price for the systems and fields we agree on. Subscriptions, API usage, data migration, and ongoing monitoring are separate unless the written agreement includes them.",
+        "CRM integration is an optional add-on, priced by custom quote. There is no published dollar amount. The quote can include the compatibility review, the agreed field mapping, the form, CRM, or scheduling connection, duplicate handling and approval rules where the platform supports them, testing of successful and failed transfers, and the handoff.",
+        "Odoo business apps setup, covering CRM, invoicing, and booking, is quoted the same way. Larger custom or multi-system work, including Salesforce and API syncs, is also a custom quote after a free consult call. The quote names the systems and fields we agree on. Subscriptions, API usage, data migration, and ongoing monitoring are separate unless the written agreement includes them.",
         "The consult call is free, and it does not obligate you to buy. Bring the tools you use today, a sample of the inquiry you want to capture, and the person who should be notified when a record is created or updated.",
       ]],
       ["B2B CRM integration in Mississippi", [
         "Some Mississippi businesses sell to other businesses. An advisor, a consultant, or a service company may take an inquiry from a website form or a scheduled call and then retype it into the CRM the sales process already uses. B2B CRM integration connects that path so the record is created or updated and the right person is notified.",
-        "The tools are still the ones you already use. We verify that the CRM or scheduling platform supports the connection and that your account has the required access before we commit. Salesforce and API syncs between more than one system remain larger custom work, quoted after a free consult. A straightforward CRM setup is still a flat project starting at $750.",
+        "The tools are still the ones you already use. We verify that the CRM or scheduling platform supports the connection and that your account has the required access before we commit. Salesforce and API syncs between more than one system remain larger custom work, quoted after a free consult. A straightforward CRM setup, including Odoo when that is the system you want, is still a custom quote with no published dollar amount.",
         "The written scope names the platforms, the customer fields, and how duplicates are handled when the platform allows it. You keep ownership of the CRM account. The integration does not promise a number of new accounts or a search ranking.",
       ]],
     ],
@@ -123,7 +123,7 @@ export const serviceSearchContent = {
   "ai-automation": {
     title: "AI Automation for Small Businesses in Jackson, MS",
     heading: "AI automation for small businesses in Jackson, MS",
-    description: "AI automation for small businesses in Jackson, MS. A website assistant answers questions and books appointments from your services, hours, and FAQs. Missed-call text-back, lead follow-up, review requests, and owner training can be part of the same quote. Flat-price setup, quoted after a free 15-minute call.",
+    description: "AI automation for small businesses in Jackson, MS. A website assistant answers questions and books appointments from your services, hours, and FAQs. Missed-call text-back, lead follow-up, review requests, and owner training can be part of the same quote. Custom quote, after a free 15-minute call.",
     sections: [
       ["Start with the website assistant", [
         "The first setup most owners ask about is a chat assistant on the website. A customer can open it in the evening, on a Saturday, or while you are on another job, and ask the questions you already answer every week. Do you serve their part of Jackson, Ridgeland, Madison, Flowood, Brandon, Pearl, or Clinton? What does the job include? Can they get on the schedule?",
@@ -157,7 +157,7 @@ export const serviceSearchContent = {
       ]],
       ["What the 15-minute call is for", [
         "You do not need to pick a package before we talk. The free call is 15 minutes. Tell Wes which part is slipping: questions on the website, calls you cannot answer, follow-up that waits too long, reviews that never get requested, or writing that piles up at night.",
-        "Flat-price setup, quoted after a free 15-minute call. The quote names which of these setups are included, what you will review before a customer sees it, and how the handoff works. You do not have to buy anything on the call. Accounts for your website, your phone, or a writing tool stay in your name.",
+        "Custom quote, after a free 15-minute call. The quote names which of these setups are included, what you will review before a customer sees it, and how the handoff works. You do not have to buy anything on the call. Accounts for your website, your phone, or a writing tool stay in your name.",
         "Wes at The Sip Web Studio does this work for small businesses in Jackson and the surrounding Mississippi communities, including Ridgeland, Madison, Flowood, Brandon, Pearl, and Clinton. You work with the person who sets the tools up and who sits with you for the training. The setup does not promise a number of leads, a search ranking, or a stack of new reviews. It puts a clear next step in front of the customer and a record in front of you.",
       ]],
     ],

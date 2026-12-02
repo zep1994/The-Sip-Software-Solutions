@@ -76,7 +76,8 @@ const crmMain = pages.get('/services/crm-integrations').match(/<main[\s\S]*?<\/m
 const crmWords = crmMain.trim().split(/\s+/).filter(Boolean);
 assert.ok(crmWords.length >= 1000, `CRM page has ${crmWords.length} words`);
 assert.ok(pages.get('/').includes('>CRM integration services in Jackson, MS<'), 'Homepage promotes CRM integrations');
-assert.ok(pages.get('/services/crm-integrations').includes('Starting at $750'), 'CRM pricing is visible');
+assert.ok(pages.get('/services/crm-integrations').includes('Custom quote'), 'CRM pricing is a custom quote');
+assert.ok(!/\$\d/.test(crmMain), 'CRM page has no dollar prices');
 const aiMain = pages.get('/services/ai-automation').match(/<main[\s\S]*?<\/main>/)[0]
  .replace(/<script[\s\S]*?<\/script>/g, ' ')
  .replace(/<[^>]+>/g, ' ')
@@ -84,7 +85,7 @@ const aiMain = pages.get('/services/ai-automation').match(/<main[\s\S]*?<\/main>
 const aiWords = aiMain.trim().split(/\s+/).filter(Boolean);
 assert.ok(aiWords.length >= 900, `AI automation page has ${aiWords.length} words`);
 assert.ok(!/\$\d/.test(aiMain), 'AI automation page has no dollar prices');
-assert.ok(aiMain.includes('Flat-price setup, quoted after a free 15-minute call'), 'AI pricing line is present');
+assert.ok(aiMain.includes('Custom quote, after a free 15-minute call'), 'AI pricing line is present');
 assert.ok(pages.get('/').includes('href="/services/ai-automation"'), 'Homepage links to AI automation');
 assert.ok(pages.get('/services').includes('href="/services/ai-automation"'), 'Services listing links to AI automation');
 for (const service of primaryServices) assert.ok(pages.get('/').includes(`href="/services/${service.slug}"`), `Homepage links to ${service.slug}`);
@@ -95,7 +96,13 @@ for (const [slug, content] of Object.entries(serviceSearchContent)) {
 assert.ok(pages.get('/work/magnolia-mergers-acquisitions').includes('href="/services/website-design"'), 'Case study links to website service');
 console.log(`Passed: ${routes.length} generated pages, self canonicals, H1s, metadata, JSON-LD, ${count} internal links/anchors, sitemap coverage, robots sitemap, and organization schema.`);
 
-assert.ok(pages.get('/').includes('<title>Web Design Jackson, MS | Websites from $750 | The Sip Web Studio</title>'), 'Homepage targets Jackson web design');
+assert.ok(pages.get('/').includes('<title>Web Design Jackson, MS | Websites $99/mo | The Sip Web Studio</title>'), 'Homepage targets Jackson web design');
+assert.ok(pages.get('/').includes('$99/mo'), 'Homepage shows the monthly plan');
+assert.ok(pages.get('/').includes('priceRange":"$99/mo"') || pages.get('/').includes('"priceRange":"$99/mo"'), 'Organization price range is the monthly plan');
+const retiredPrices = ['$750', '$1,500', '$4,500', '$299', '$399', '$499', '$199', '$349', '$799', '$79/month', '$149/month', '$299/month'];
+for (const [route, html] of pages) {
+  for (const price of retiredPrices) assert.ok(!html.includes(price), `${route} still shows ${price}`);
+}
 assert.ok(pages.get('/').includes('href="/services/local-seo"'), 'Homepage links to local SEO');
 assert.ok(pages.get('/services/website-design').includes('Redesign without losing useful pages'), 'Redesign guidance is rendered');
 assert.ok(pages.get('/').includes('<a href="/services/website-design">Web design</a>'), 'Direct main navigation link to web design');
