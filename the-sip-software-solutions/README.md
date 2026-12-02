@@ -109,7 +109,7 @@ One subscription replaces the old one-time packages and care tiers.
 |------|-------|----------|
 | **Website plan** | **$85/month** | Custom website build · Hosting · Free domain for the first year · Up to 3 changes a month are included, then $75/hr · Basic Google and local SEO upkeep · Support. No setup fee. No contract, cancel anytime. Or prepay $850/year, which is 2 months free. |
 
-Optional add-ons: Odoo Start is $499 setup plus $79/mo support for CRM on the free app. Odoo Business is $1,250 setup plus $149/mo support for CRM, invoicing, and scheduling for about 2 users. You hold your own Odoo license, so Odoo fees are separate. Other CRM work, AI automation, and advanced local SEO are a custom quote.
+Optional add-ons: Sip Office Starter is $499 setup plus $79/mo support, one place to track leads and customers. Sip Office Pro is $1,250 setup plus $149/mo support, with leads, invoicing, and scheduling together. Built on Odoo; you own your license, and Odoo's own fees are separate. Other CRM work, AI automation, and advanced local SEO are a custom quote.
 
 ---
 

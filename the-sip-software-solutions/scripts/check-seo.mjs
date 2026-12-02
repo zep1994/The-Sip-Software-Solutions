@@ -43,7 +43,7 @@ for(const route of routes){
   const breadcrumb = data.find(item => item['@type'] === 'BreadcrumbList');
   assert.ok(breadcrumb, route + ': breadcrumb schema');
   assert.deepEqual(breadcrumb.itemListElement.map(item => item.item), [base, base + '/services', base + route], route + ': breadcrumb URLs');
-  assert.equal(data.find(item => item['@type'] === 'Service').description, html.match(/<meta name="description" content="([^"]+)"/)[1].replaceAll('&amp;', '&'), route + ': service schema matches description');
+  assert.equal(data.find(item => item['@type'] === 'Service').description, decode(html.match(/<meta name="description" content="([^"]+)"/)[1]), route + ': service schema matches description');
   assert.ok(html.includes('property="og:image"'),`${route}: social image`);
   assert.ok(html.includes('name="twitter:title"'),`${route}: twitter metadata`);
  }
@@ -76,10 +76,11 @@ const crmMain = pages.get('/services/crm-integrations').match(/<main[\s\S]*?<\/m
 const crmWords = crmMain.trim().split(/\s+/).filter(Boolean);
 assert.ok(crmWords.length >= 1000, `CRM page has ${crmWords.length} words`);
 assert.ok(pages.get('/').includes('>CRM integration services in Jackson, MS<'), 'Homepage promotes CRM integrations');
-assert.ok(pages.get('/services/crm-integrations').includes('Odoo Start'), 'Odoo Start is on the CRM page');
-assert.ok(crmMain.includes('$499') && crmMain.includes('$79'), 'Odoo Start prices are visible');
-assert.ok(crmMain.includes('Odoo Business') && crmMain.includes('$1,250') && crmMain.includes('$149'), 'Odoo Business prices are visible');
-assert.ok(crmMain.includes('own Odoo license') && crmMain.includes('Odoo fees are separate'), 'Odoo license note is visible');
+assert.ok(pages.get('/services/crm-integrations').includes('Sip Office Starter'), 'Sip Office Starter is on the CRM page');
+assert.ok(crmMain.includes('$499') && crmMain.includes('$79'), 'Sip Office Starter prices are visible');
+assert.ok(crmMain.includes('Sip Office Pro') && crmMain.includes('$1,250') && crmMain.includes('$149'), 'Sip Office Pro prices are visible');
+assert.ok(decode(crmMain).includes("Built on Odoo; you own your license, and Odoo's own fees are separate."), 'Odoo license note is visible');
+assert.ok(!crmMain.includes('Odoo Start') && !crmMain.includes('Odoo Business'), 'CRM package names do not use Odoo');
 const aiMain = pages.get('/services/ai-automation').match(/<main[\s\S]*?<\/main>/)[0]
  .replace(/<script[\s\S]*?<\/script>/g, ' ')
  .replace(/<[^>]+>/g, ' ')
