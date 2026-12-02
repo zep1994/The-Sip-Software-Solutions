@@ -98,6 +98,10 @@ console.log(`Passed: ${routes.length} generated pages, self canonicals, H1s, met
 
 assert.ok(pages.get('/').includes('<title>Web Design Jackson, MS | Websites $99/mo | The Sip Web Studio</title>'), 'Homepage targets Jackson web design');
 assert.ok(pages.get('/').includes('$99/mo'), 'Homepage shows the monthly plan');
+for (const route of ['/', '/services/website-design']) {
+  assert.ok(pages.get(route).includes('3 changes'), `${route}: edit cap is visible`);
+  assert.ok(pages.get(route).includes('$75'), `${route}: hourly rate after the cap is visible`);
+}
 assert.ok(pages.get('/').includes('priceRange":"$99/mo"') || pages.get('/').includes('"priceRange":"$99/mo"'), 'Organization price range is the monthly plan');
 const retiredPrices = ['$750', '$1,500', '$4,500', '$299', '$399', '$499', '$199', '$349', '$799', '$79/month', '$149/month', '$299/month'];
 for (const [route, html] of pages) {

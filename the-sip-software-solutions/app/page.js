@@ -61,7 +61,7 @@ const packages = [
       "Custom website build",
       "Hosting and support",
       "Free domain for the first year",
-      "Small monthly edits and updates",
+      "Up to 3 changes a month are included, then $75/hr",
       "Basic Google and local SEO upkeep",
     ],
     href: "/services/website-design",
@@ -81,7 +81,7 @@ const packages = [
 const homeFaqs = [
             [
               "What is included for $99/mo?",
-              "The website plan is $99/mo with no setup fee and a 12-month commitment. It includes a custom website build, hosting, a free domain for the first year, small monthly edits and updates, basic Google and local SEO upkeep, and support. Your proposal confirms the page list, content responsibilities, and revisions.",
+              "The website plan is $99/mo with no setup fee and a 12-month commitment. It includes a custom website build, hosting, a free domain for the first year, basic Google and local SEO upkeep, and support. Up to 3 changes a month are included, then $75/hr. Your proposal confirms the page list, content responsibilities, and revisions.",
             ],
             [
               "What is the difference between web design and web development?",
@@ -105,7 +105,11 @@ const homeFaqs = [
             ],
             [
               "Do you offer support after launch?",
-              "Yes. Support, hosting, small monthly edits, and basic Google and local SEO upkeep are included in the $99/mo plan. Advanced work is a custom quote.",
+              "Yes. Support, hosting, and basic Google and local SEO upkeep are included in the $99/mo plan. Up to 3 changes a month are included, then $75/hr. Advanced work is a custom quote.",
+            ],
+            [
+              "What counts as a change?",
+              "One update like swapping text or photos, adding a menu item, or updating hours.",
             ],
           ];
 const homeTitle = "Web Design Jackson, MS | Websites $99/mo | The Sip Web Studio";
@@ -147,7 +151,7 @@ export default function Home() {
             Custom website design, web development, and website redesign for Jackson small businesses. Give customers clear service information, a mobile-friendly experience, and a straightforward way to contact you.
           </p>
           <p>
-            Work directly with Wes from page planning and design through development and launch. The website plan is $99/mo with no setup fee: a custom website, hosting, a free domain for the first year, small monthly edits, basic Google and local SEO upkeep, and support, on a 12-month commitment.
+            Work directly with Wes from page planning and design through development and launch. The website plan is $99/mo with no setup fee: a custom website, hosting, a free domain for the first year, basic Google and local SEO upkeep, and support, on a 12-month commitment. Up to 3 changes a month are included, then $75/hr.
           </p>
           <div className="actions">
             <a className="button" href="#contact">
@@ -470,12 +474,12 @@ export default function Home() {
               </article>
             ))}
           </div>
-          <p className="small service-intro">The website plan is $99/mo for 12 months, with no setup fee. It includes the custom website, hosting, a free domain for the first year, small monthly edits, basic Google and local SEO upkeep, and support. Odoo, CRM integrations, AI automation, and advanced local SEO are custom quotes. No guaranteed leads or rankings. A written scope is confirmed before development.</p>
+          <p className="small service-intro">The website plan is $99/mo for 12 months, with no setup fee. It includes the custom website, hosting, a free domain for the first year, basic Google and local SEO upkeep, and support. Up to 3 changes a month are included, then $75/hr. Odoo, CRM integrations, AI automation, and advanced local SEO are custom quotes. No guaranteed leads or rankings. A written scope is confirmed before development.</p>
           <div className="care-row">
             <div>
               <h3>A little care goes a long way.</h3>
               <p>
-                Included every month: hosting, small edits and updates, basic Google and local SEO upkeep, and support. The first year of the domain is included.
+                Included every month: hosting, basic Google and local SEO upkeep, and support. Up to 3 changes a month are included, then $75/hr. The first year of the domain is included.
               </p>
             </div>
             <Link className="text-link" href="/services/website-care">

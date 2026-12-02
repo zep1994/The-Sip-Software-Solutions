@@ -71,7 +71,7 @@ const schema = {
       makesOffer: {
         "@type": "Offer",
         name: "Website plan",
-        description: "Custom website build, hosting, a free domain for the first year, small monthly edits and updates, basic Google and local SEO upkeep, and support. No setup fee. 12-month commitment.",
+        description: "Custom website build, hosting, a free domain for the first year, basic Google and local SEO upkeep, and support. Up to 3 changes a month are included, then $75/hr. No setup fee. 12-month commitment.",
         price: "99.00",
         priceCurrency: "USD",
         url: "https://thesipwebstudio.com/#pricing",
