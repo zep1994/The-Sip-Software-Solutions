@@ -42,19 +42,19 @@ const exampleSites = [
 const packages = [
   {
     title: "Odoo & CRM",
-    price: "Quote",
+    price: "$499",
     suffix: "",
-    note: "Custom quote",
+    note: "Odoo Start setup",
     eyebrow: "Optional add-on",
-    description: "Business apps and connections, scoped to the tools you use.",
-    items: ["Odoo CRM, invoicing, and booking", "CRM integrations", "Scoped after a free consult", "No published dollar amount"],
+    description: "Two Odoo packages, plus other CRM work by custom quote. You hold your own Odoo license, so Odoo fees are separate.",
+    items: ["Odoo Start: $499 setup + $79/mo support", "CRM on Odoo’s free app", "Odoo Business: $1,250 setup + $149/mo support", "CRM, invoicing, and scheduling for about 2 users"],
     href: "/services/crm-integrations",
   },
   {
     title: "Website plan",
     price: "$85",
     suffix: "/mo",
-    note: "No setup fee",
+    note: "No setup fee. Or prepay $850/year, which is 2 months free.",
     eyebrow: "No contract, cancel anytime",
     description: "A custom website, hosting, and the care that keeps it current.",
     items: [
@@ -110,6 +110,10 @@ const homeFaqs = [
             [
               "What counts as a change?",
               "One update like swapping text or photos, adding a menu item, or updating hours.",
+            ],
+            [
+              "What happens if I cancel?",
+              "Your domain is always registered in your name. If you cancel, the site and hosting stay with The Sip; you can buy a full site export for $500 before month 6, $250 in months 6–11, or free after 12 months.",
             ],
           ];
 const homeTitle = "Web Design Jackson, MS | Websites $85/mo | The Sip Web Studio";
@@ -257,7 +261,7 @@ export default function Home() {
           ))}
         </div>
       </section>
-      <section className="quick-start section wrap"><div className="section-heading"><div><p className="eyebrow">Optional add-ons</p><h2>Small step.<br /><em>Useful change.</em></h2></div><p>The website plan is $85/mo. These add-ons are priced by custom quote, with no dollar amount on the site: Odoo business apps, CRM integrations, AI automation, and advanced local SEO and Google Business Profile growth.</p></div><div className="pricing-grid">{[["Odoo business apps", "Quote", "CRM, invoicing, and booking, scoped to the apps you need.", "crm-integrations"], ["AI automation", "Quote", "A website assistant, missed-call follow-up, and owner training.", "ai-automation"], ["Advanced local SEO", "Quote", "Google Business Profile growth and local SEO beyond basic upkeep.", "local-seo"]].map(([title, price, description, slug]) => <article key={slug}><p className="eyebrow">Custom quote</p><h3>{title}</h3><p className="price">{price}</p><p>{description}</p><div className="actions"><Link className="text-link" href={`/services/${slug}`}>See what’s included ↗</Link></div></article>)}</div><p className="small service-intro">Basic Google and local SEO upkeep is included in the website plan. <Link className="text-link" href="/services">Browse all services, including reviews, booking, and AI ↗</Link></p></section>
+      <section className="quick-start section wrap"><div className="section-heading"><div><p className="eyebrow">Optional add-ons</p><h2>Small step.<br /><em>Useful change.</em></h2></div><p>The website plan is $85/mo. Odoo Start and Odoo Business are set packages. You hold your own Odoo license, so Odoo fees are separate. AI automation and advanced local SEO stay a custom quote.</p></div><div className="pricing-grid">{[["Odoo Start", "$499", "CRM on Odoo’s free app. $79/mo support.", "crm-integrations"], ["Odoo Business", "$1,250", "CRM, invoicing, and scheduling for about 2 users. $149/mo support.", "crm-integrations"], ["AI automation", "Quote", "A website assistant, missed-call follow-up, and owner training.", "ai-automation"], ["Advanced local SEO", "Quote", "Google Business Profile growth and local SEO beyond basic upkeep.", "local-seo"]].map(([title, price, description, slug]) => <article key={title}><p className="eyebrow">{price === "Quote" ? "Custom quote" : "Add-on package"}</p><h3>{title}</h3><p className="price">{price}</p><p>{description}</p><div className="actions"><Link className="text-link" href={`/services/${slug}`}>See what’s included ↗</Link></div></article>)}</div><p className="small service-intro">Basic Google and local SEO upkeep is included in the website plan. <Link className="text-link" href="/services">Browse all services, including reviews, booking, and AI ↗</Link></p></section>
       <section id="portfolio" className="work-section section">
         <div className="wrap">
           <div className="section-heading">
@@ -474,7 +478,7 @@ export default function Home() {
               </article>
             ))}
           </div>
-          <p className="small service-intro">The website plan is $85/mo with no setup fee, no contract, cancel anytime. It includes the custom website, hosting, a free domain for the first year, basic Google and local SEO upkeep, and support. Up to 3 changes a month are included, then $75/hr. Odoo, CRM integrations, AI automation, and advanced local SEO are custom quotes. No guaranteed leads or rankings. A written scope is confirmed before development.</p>
+          <p className="small service-intro">The website plan is $85/mo with no setup fee, no contract, cancel anytime. It includes the custom website, hosting, a free domain for the first year, basic Google and local SEO upkeep, and support. Up to 3 changes a month are included, then $75/hr. Odoo Start is $499 setup plus $79/mo support. Odoo Business is $1,250 setup plus $149/mo support. You hold your own Odoo license, so Odoo fees are separate. Other CRM work, AI automation, and advanced local SEO are custom quotes. No guaranteed leads or rankings. Your domain is always registered in your name. If you cancel, the site and hosting stay with The Sip; you can buy a full site export for $500 before month 6, $250 in months 6–11, or free after 12 months. A written scope is confirmed before development.</p>
           <div className="care-row">
             <div>
               <h3>A little care goes a long way.</h3>

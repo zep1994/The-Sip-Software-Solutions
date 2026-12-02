@@ -71,7 +71,7 @@ const schema = {
       makesOffer: {
         "@type": "Offer",
         name: "Website plan",
-        description: "Custom website build, hosting, a free domain for the first year, basic Google and local SEO upkeep, and support. Up to 3 changes a month are included, then $75/hr. No setup fee. No contract, cancel anytime.",
+        description: "Custom website build, hosting, a free domain for the first year, basic Google and local SEO upkeep, and support. Up to 3 changes a month are included, then $75/hr. No setup fee. No contract, cancel anytime. Or prepay $850/year, which is 2 months free. Your domain is always registered in your name. If you cancel, the site and hosting stay with The Sip; you can buy a full site export for $500 before month 6, $250 in months 6–11, or free after 12 months.",
         price: "85.00",
         priceCurrency: "USD",
         url: "https://thesipwebstudio.com/#pricing",
