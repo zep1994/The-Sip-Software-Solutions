@@ -2,17 +2,13 @@ import { services } from "./services/data.js";
 export default function sitemap() {
   const base = "https://thesipwebstudio.com";
   const previous = "2026-11-18";
-  const revised = "2026-11-23";
+  const revised = "2026-12-02";
   const revisedPaths = new Set([
     "/",
     "/about",
-    "/contact",
     "/services",
-    "/services/crm-integrations",
-    "/services/website-design",
-    "/services/local-seo",
     "/web-design-ridgeland-ms",
-    "/work/magnolia-mergers-acquisitions",
+    ...services.map(({ slug }) => `/services/${slug}`),
   ]);
   return [
     { url: `${base}/`, changeFrequency: "monthly", priority: 1 },
