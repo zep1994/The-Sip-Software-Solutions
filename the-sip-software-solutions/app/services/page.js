@@ -21,13 +21,13 @@ export default function ServicesPage() {
         <div className="case-hero">
           <p className="eyebrow">Website projects &amp; ongoing support</p>
           <h1>Website design &amp; development services <br /><em>for Jackson, MS businesses.</em></h1>
-          <p className="lead">Plan a new business website, redesign an existing site, or arrange local SEO and website care after launch. The website plan is $99/mo. Optional add-ons are a custom quote. Automation, integrations, and custom software are available when your project needs additional functionality.</p>
+          <p className="lead">Plan a new business website, redesign an existing site, or arrange local SEO and website care after launch. The website plan is $85/mo. Optional add-ons are a custom quote. Automation, integrations, and custom software are available when your project needs additional functionality.</p>
           <div className="actions">
             <Link className="button" href="/#contact">Get a free business growth review ↗</Link>
             <a className="text-link" href="#service-prices">Compare services and pricing ↓</a>
           </div>
         </div>
-        <p className="service-intro">Serving Jackson, Madison, Ridgeland, Brandon, Flowood, Pearl, and Clinton. Work directly with Wes on a defined scope. The website plan is $99/mo with no setup fee and a 12-month commitment. Hosting and the first year of a domain are included. Odoo, CRM, AI automation, and advanced local SEO are custom quotes.</p>
+        <p className="service-intro">Serving Jackson, Madison, Ridgeland, Brandon, Flowood, Pearl, and Clinton. Work directly with Wes on a defined scope. The website plan is $85/mo with no setup fee, no contract, cancel anytime. Hosting and the first year of a domain are included. Odoo, CRM, AI automation, and advanced local SEO are custom quotes.</p>
         <section aria-labelledby="primary-services"><h2 id="primary-services">Four ways to improve<br /><em>your business technology.</em></h2><div className="service-catalog">{primaryServices.map(service => <article key={service.slug}><h3><Link href={serviceHref(service.slug)}>{service.title}</Link></h3><p>{service.description}</p><Link className="text-link" href={serviceHref(service.slug)}>View scope and project details ↗</Link></article>)}</div></section>
         <nav className="service-jump-links" aria-label="Service categories">
           {serviceGroups.map(group => <a key={group.title} href={`#${group.slugs[0]}`}>{group.title} ↓</a>)}
