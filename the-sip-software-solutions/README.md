@@ -107,9 +107,9 @@ One subscription replaces the old one-time packages and care tiers.
 
 | Plan | Price | Includes |
 |------|-------|----------|
-| **Website plan** | **$99/month** | Custom website build · Hosting · Free domain for the first year · Small monthly edits · Basic Google and local SEO upkeep · Support. No setup fee. 12-month commitment. |
+| **Website plan** | **$85/month** | Custom website build · Hosting · Free domain for the first year · Up to 3 changes a month are included, then $75/hr · Basic Google and local SEO upkeep · Support. No setup fee. No contract, cancel anytime. Or prepay $850/year, which is 2 months free. |
 
-Optional add-ons are priced by custom quote, with no published dollar amount: Odoo business apps setup (CRM, invoicing, booking), CRM integrations, AI automation, and advanced local SEO and Google Business Profile growth.
+Optional add-ons: Odoo Start is $499 setup plus $79/mo support for CRM on the free app. Odoo Business is $1,250 setup plus $149/mo support for CRM, invoicing, and scheduling for about 2 users. You hold your own Odoo license, so Odoo fees are separate. Other CRM work, AI automation, and advanced local SEO are a custom quote.
 
 ---
 
