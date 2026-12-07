@@ -501,9 +501,13 @@ export default function Home() {
             in <em>Jackson, MS.</em>
           </h2>
           <p>
-            Serving Jackson and the surrounding metro, including Ridgeland,
-            Madison, Brandon, Flowood, Pearl, and Clinton. From professional
-            services to local trades, I design and build websites that explain what you offer and help customers request an estimate or consultation.
+            Serving Jackson and the surrounding metro, including{" "}
+            <Link href="/web-design-ridgeland-ms">Ridgeland</Link>,{" "}
+            <Link href="/web-design-madison-ms">Madison</Link>,{" "}
+            <Link href="/web-design-brandon-ms">Brandon</Link>,{" "}
+            <Link href="/web-design-flowood-ms">Flowood</Link>, Pearl, and Clinton. From professional
+            services to local trades, I design and build websites that explain what you offer and help customers request an estimate or consultation.{" "}
+            <Link href="/services/crm-integrations">CRM setup in Jackson, MS</Link> is available when inquiries should land in the system you already use.
           </p>
         </div>
         <div className="faq">

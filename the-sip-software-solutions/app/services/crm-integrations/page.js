@@ -1,6 +1,6 @@
 import ServicePage, { serviceMetadata } from "../ServicePage";
 
-const title = "CRM Integration Services in Jackson, MS | The Sip Web Studio";
+const title = "CRM Setup in Jackson, MS | Quoted per job";
 const pageMetadata = serviceMetadata("crm-integrations");
 
 export const metadata = {

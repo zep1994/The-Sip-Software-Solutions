@@ -59,6 +59,10 @@ const additionalServices = [
       ["Can you move my old customer data?", "Data migration can be scoped separately after reviewing the records, formats, and permissions."],
       ["Do you integrate Salesforce?", "Salesforce connections are larger custom or multi-system work, as are API syncs between systems. That work is a custom quote after a free consult call, once we review account access and the fields that need to move."],
       ["Can you set up Sip Office?", "Yes. Sip Office Starter is one place to track leads and customers. Sip Office Pro puts leads, invoicing, and scheduling together. Built on Odoo; you own your license, and Odoo's own fees are separate."],
+      ["Do you integrate HubSpot in Jackson, MS?", "Yes, when your HubSpot account supports the connection and you can grant access. We map the fields, test a successful transfer and a failed one, and hand the workflow to your team. HubSpot work is quoted per job."],
+      ["Can you connect Zoho or Sip Office?", "Yes. Sip Office Starter and Sip Office Pro are set packages for leads, invoicing, and scheduling. Zoho and other CRMs are quoted per job after we check the account. Sip Office is built on Odoo; you own your license, and Odoo's own fees are separate."],
+      ["Can you migrate our old CRM?", "Migration is separate from the live connection. We review the records, the format, and the permissions, then quote the move. You keep ownership of the CRM account."],
+      ["Do you offer a CRM audit in Jackson, MS?", "Yes. A CRM audit reviews how inquiries are captured, where they are retyped, and which fields fail to sync. You get a written list of fixes. The audit is quoted per job and does not promise a number of new leads."],
     ],
   },
   {
