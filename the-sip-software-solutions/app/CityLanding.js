@@ -1,5 +1,6 @@
 import BusinessContact from "./BusinessContact";
 import FaqJsonLd from "./FaqJsonLd";
+import { googleMapsUrl, googleProfileUrl, openingHoursSpecification } from "./googleListing";
 import Link from "next/link";
 import { socialMetadata } from "./socialMetadata";
 
@@ -25,6 +26,9 @@ export default function CityLanding({ city, path, title, description, faqs, lead
     telephone: "+1-601-812-8079",
     email: "wes@thesipwebstudio.com",
     address: { "@type": "PostalAddress", addressLocality: "Jackson", addressRegion: "MS", postalCode: "39216", addressCountry: "US" },
+    sameAs: [googleProfileUrl, googleMapsUrl],
+    hasMap: googleMapsUrl,
+    openingHoursSpecification,
     areaServed: `${city}, Mississippi`,
   };
   const service = {
