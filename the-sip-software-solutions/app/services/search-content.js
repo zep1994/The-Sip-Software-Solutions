@@ -114,7 +114,7 @@ export const serviceSearchContent = {
         },
       ]],
     ],
-    links: ["website-design", "google-business-profile", "local-growth"],
+    links: ["website-design", "google-business-profile", "local-seo"],
   },
   "business-automation": {
     title: "Business Automation in Jackson, MS",
@@ -160,7 +160,7 @@ export const serviceSearchContent = {
   "crm-integrations": {
     title: "CRM Setup & Integration, Jackson, MS",
     heading: "CRM setup, integration, and audits for Mississippi small businesses",
-    description: "CRM setup, integration, and audits for Mississippi small businesses in Jackson, MS. Stop retyping leads. Quoted per job. Book a free consult.",
+    description: "Salesforce and HubSpot integration for Jackson, MS and Mississippi businesses. Forms, lead routing, and contact sync. Quoted per job. Book a free call.",
     sections: [
       ["A connection for the CRM you already use", [
         "Small businesses in Jackson, Ridgeland, Madison, Flowood, Brandon, Pearl, and Clinton often take an estimate on the website and then retype the same details into a customer record. CRM setup, integration, and audits for Mississippi small businesses close that gap.",
@@ -173,6 +173,14 @@ export const serviceSearchContent = {
         "Before any build, we verify that the tools support a suitable integration and that your account has the required access. The written scope then names the platforms and the customer fields that will move. If a tool cannot support the transfer, we say so before you commit.",
         "Salesforce is handled as larger custom or multi-system work. API syncs that move records between more than one system are handled the same way. That work is a custom quote after a free consult call. It is not assumed in a smaller CRM connection.",
         "An older customer list can be reviewed for migration only after we see the records, the format, and the permissions. Migration is scoped separately from the setup that keeps new inquiries in sync.",
+      ]],
+      ["Salesforce integration", [
+        "Salesforce integration connects the forms on your website to Salesforce so a new inquiry can create or update a contact and route to the person who should respond. We sync the contact fields named in the scope and test a successful transfer and a failed one.",
+        "Reporting stays in Salesforce, using those contacts. Salesforce integration is quoted per job after a free call.",
+      ]],
+      ["HubSpot integration", [
+        "HubSpot integration sends website form submissions into HubSpot as contacts and routes the lead to the owner or pipeline you already use. We sync the contact fields in the written scope and check that a new inquiry and an updated contact both land in the right place.",
+        "Reporting stays in HubSpot, based on those synced contacts. HubSpot integration is quoted per job, and the consult call is free.",
       ]],
       ["How a CRM integration proceeds", [
         "The sequence follows the deliverables on this page. You see the scope, including deliverables, account access, revisions, and payment milestones, before work begins. You keep ownership of your domain and business accounts.",

@@ -4,43 +4,7 @@ export const serviceGroups = [
   { title: "Lead capture & customer follow-up", description: "Give every inquiry a place to land and make the next step clear for your team.", slugs: ["lead-capture", "review-request-system"] },
   { title: "Business automation", description: "Connect bookings, customer records, and everyday tasks so you spend less time moving information around.", slugs: ["appointment-automation", "business-automation", "crm-integrations", "customer-portals", "reporting-dashboards"] },
   { title: "Practical AI solutions", description: "Answer customers, catch missed calls, and follow up while you are on the job.", slugs: ["ai-automation", "ai-solutions", "ai-document-tools"] },
-  { title: "Website care & performance", description: "Keep your online presence useful, current, and ready for customers after launch.", slugs: ["website-care", "essential-care", "business-care", "local-growth", "hosting-performance"] },
-];
-
-export const carePlans = [
-  {
-    slug: "essential-care", title: "Essential Care", price: "Included", unit: "with the $85/mo website plan",
-    tagline: "The monthly care that comes with your website.",
-    description: "Hosting and a direct point of contact are part of the $85/mo website plan, not a separate care tier. Up to 3 changes a month are included, then $75/hr.",
-    fit: "For a business on the website plan that needs routine oversight and occasional changes to hours, contact information, or existing content.",
-    includes: ["Hosting included with the website plan", "Technical maintenance appropriate to your website stack", "Up to 3 changes a month are included, then $75/hr", "Basic contact form checks", "Support from a direct point of contact"],
-    example: "Update your seasonal hours and a service description while routine checks keep an eye on website availability.",
-    timing: "Included with the website plan. There is no setup fee, no contract, and you can cancel anytime. Billing and response expectations are confirmed in your agreement.",
-    scope: "The $85/mo plan includes hosting, a free domain for the first year, basic Google and local SEO upkeep, and support. Up to 3 changes a month are included, then $75/hr. There is no separate Essential Care fee.",
-    faqs: [["Does the plan include hosting?", "Yes. Hosting is included in the $85/mo website plan. The first year of the domain is included too. There is no setup fee."], ["Can I request a redesign?", "A custom website or redesign is the website plan. Work beyond the agreed site is quoted before it starts."], ["What counts as a change?", "One update like swapping text or photos, adding a menu item, or updating hours."]],
-  },
-  {
-    slug: "business-care", title: "Business Care", price: "Custom quote", unit: "beyond the included monthly edits",
-    tagline: "More update time, when the monthly edits are not enough.",
-    description: "Support is already included in the $85/mo website plan. Up to 3 changes a month are included, then $75/hr. Reporting beyond that care is a custom quote.",
-    fit: "For a business that regularly changes services or project information and may need more than the 3 changes included each month.",
-    includes: ["Hosting and support from the website plan", "Up to 3 changes a month are included, then $75/hr", "Contact form testing when the quote includes it", "A monthly activity summary when the quote includes it", "A direct point of contact for website requests"],
-    example: "Add recent work photos and refresh several service pages in a month when the 3 included changes would not cover the work. Further changes are $75/hr.",
-    timing: "Quoted after a look at the updates you need. The website plan has no setup fee, no contract, and you can cancel anytime.",
-    scope: "There is no separate Business Care price. Hosting and support are included in the $85/mo plan. Up to 3 changes a month are included, then $75/hr. New pages and reporting beyond that care are a custom quote. Reports depend on available tracking and access.",
-    faqs: [["Does this include ongoing SEO campaigns?", "Basic Google and local SEO upkeep is included in the website plan. Advanced local SEO and Google Business Profile growth are a custom quote."], ["What if my updates exceed the included edits?", "Changes after the 3 included each month are $75/hr. There is no second monthly tier."]],
-  },
-  {
-    slug: "local-growth", title: "Local Growth", price: "Custom quote", unit: "advanced local SEO add-on",
-    tagline: "Deeper local search work, quoted to the job.",
-    description: "Advanced local SEO and Google Business Profile growth for Jackson-area businesses. Basic upkeep is already included in the $85/mo website plan.",
-    fit: "For businesses that want more than basic Google and local SEO upkeep, with a defined scope for profile growth and page improvements.",
-    includes: ["Basic upkeep remains included in the website plan", "Advanced local SEO, scoped in the quote", "Google Business Profile growth for one eligible profile", "Content improvements named in the quote", "Reporting agreed in the written scope"],
-    example: "A landscaper’s profile and service pages get a defined round of local SEO work beyond the basic upkeep included with the website.",
-    timing: "Quoted after a review of the website and the eligible profile. The website plan has no setup fee, no contract, and you can cancel anytime.",
-    scope: "Basic Google and local SEO upkeep is included in the $85/mo website plan. Advanced local SEO and Google Business Profile growth are an optional add-on, priced by custom quote. No dollar amount is set on this page. Advertising, additional locations, and major new pages are quoted with the work. You retain ownership of the profile. No rankings, leads, or revenue are guaranteed.",
-    faqs: [["Is advanced local SEO included in the website plan?", "Basic upkeep is included. Advanced local SEO and Google Business Profile growth are a custom quote, separate from the $85/mo plan."], ["Is there a one-time visibility package?", "No. The website plan includes basic upkeep. Deeper local search work is quoted. Rankings are not guaranteed."]],
-  },
+  { title: "Website care & performance", description: "Keep your online presence useful, current, and ready for customers after launch.", slugs: ["website-care", "hosting-performance"] },
 ];
 
 const additionalServices = [
@@ -243,4 +207,4 @@ const coreServices = [
   },
 ];
 
-export const services = [...coreServices, ...additionalServices, ...carePlans];
+export const services = [...coreServices, ...additionalServices];
