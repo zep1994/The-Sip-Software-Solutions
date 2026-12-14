@@ -3,6 +3,13 @@ const nextConfig = {
   images: { minimumCacheTTL: 2592000 },
   poweredByHeader: false,
   output: "standalone",
+  async redirects() {
+    return [
+      { source: "/services/essential-care", destination: "/services/website-care", permanent: true },
+      { source: "/services/business-care", destination: "/services/website-care", permanent: true },
+      { source: "/services/local-growth", destination: "/services/local-seo", permanent: true },
+    ];
+  },
 };
 
 export default nextConfig;

@@ -4,7 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import ContactForm from "../ContactForm";
 import LeadDemo from "../LeadDemo";
-import { services, serviceGroups, carePlans, serviceHref } from "./data";
+import { services, serviceGroups, serviceHref } from "./data";
 import { serviceSearchContent } from "./search-content";
 
 const metadataTitles = {
@@ -78,15 +78,6 @@ export default function ServicePage({ slug }) {
         <div className="case-grid"><h2>Serving the Jackson metro</h2><div><p>The Sip Web Studio, 601-812-8079, Jackson, MS 39216. We work with businesses in Jackson, Madison, Ridgeland, Brandon, Flowood, Pearl, and Clinton. Tell us where your customers are so your website explains your actual service area.</p><p>Pair your website with <Link href="/services/local-seo">local SEO in Jackson, MS</Link>, <Link href="/services/crm-integrations">CRM setup and integration</Link>, or <Link href="/services/website-care">website care</Link>. City pages: <Link href="/web-design-ridgeland-ms">Ridgeland</Link>, <Link href="/web-design-madison-ms">Madison</Link>, <Link href="/web-design-brandon-ms">Brandon</Link>, and <Link href="/web-design-flowood-ms">Flowood</Link>.</p></div></div>
       </section>}
       <div className="case-grid"><h2>Is this a good fit?</h2><p>{service.fit}</p></div>
-      {slug === "website-care" && <section className="care-plan-comparison" aria-labelledby="care-plans-title">
-        <h2 id="care-plans-title">Care with the <em>website plan.</em></h2>
-        <div className="service-catalog">{carePlans.map(plan => <article key={plan.slug}>
-          <h3><Link href={serviceHref(plan.slug)}>{plan.title}</Link></h3>
-          <p className="catalog-price"><strong>{plan.price}</strong><span>{plan.unit}</span></p>
-          <p>{plan.description}</p>
-          <Link className="text-link" href={serviceHref(plan.slug)}>View {plan.title} details ↗</Link>
-        </article>)}</div>
-      </section>}
       <div id="included" className="case-grid"><h2>What you get</h2><ul className="deliverables">{service.includes.map(item => <li key={item}>{item}</li>)}</ul></div>
       <div className="case-grid"><h2>In everyday terms</h2><div><p className="eyebrow">Illustrative example</p><p>{service.example}</p></div></div>
       <div className="case-grid"><h2>A clear scope</h2><div><p>{service.scope}</p><p>Before work begins, you receive a written scope covering deliverables, account access, revisions, payment milestones, and support. You keep ownership of your domain and business accounts.</p></div></div>

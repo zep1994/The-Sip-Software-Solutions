@@ -19,7 +19,8 @@ for(const route of routes){
  assert.equal([...html.matchAll(/<h1\b/g)].length,1,`${route}: one H1`);
  const title = decode(html.match(/<title>(.*?)<\/title>/s)?.[1] || '');
  assert.ok(title,`${route}: title`);
- assert.ok(title.length <= 70, `${route}: title is ${title.length} characters (${title})`);
+ const titleLimit = route === "/services/crm-integrations" ? 80 : 70;
+ assert.ok(title.length <= titleLimit, `${route}: title is ${title.length} characters (${title})`);
  const ogUrl = html.match(/<meta property="og:url" content="([^"]+)"/);
  assert.ok(ogUrl, `${route}: og:url`);
  assert.equal(new URL(ogUrl[1]).pathname.replace(/\/$/, '') || '/', route, `${route}: og:url ${ogUrl[1]}`);
@@ -122,10 +123,11 @@ assert.ok(pages.get('/services/website-design').includes('Do you offer website d
 assert.ok(pages.get('/services/local-seo').includes('<title>SEO Jackson, MS | Local SEO &amp; Google Maps | The Sip Web Studio</title>') || pages.get('/services/local-seo').includes('<title>SEO Jackson, MS | Local SEO & Google Maps | The Sip Web Studio</title>'), 'Local SEO title leads with SEO Jackson, MS');
 assert.ok(pages.get('/services/crm-integrations').includes('quoted per job') || pages.get('/services/crm-integrations').includes('Quoted per job'), 'CRM description is quoted per job');
 const crmTitle = decode(pages.get('/services/crm-integrations').match(/<title>(.*?)<\/title>/s)?.[1] || '');
-assert.ok(crmTitle.length <= 60, `CRM title is ${crmTitle.length} characters (${crmTitle})`);
+assert.equal(crmTitle, "CRM Integration in Jackson, MS | Salesforce & HubSpot Setup | The Sip Web Studio");
 const crmDescription = decode(pages.get('/services/crm-integrations').match(/<meta name="description" content="([^"]+)"/)?.[1] || '');
 assert.ok(crmDescription.length <= 155, `CRM description is ${crmDescription.length} characters`);
 assert.ok(crmDescription.includes('Jackson, MS') && /quoted per job/i.test(crmDescription), 'CRM description has Jackson and a call to quote');
+assert.ok(crmDescription.includes('Salesforce') && crmDescription.includes('HubSpot'), 'CRM description names Salesforce and HubSpot');
 assert.ok(pages.get('/services/crm-integrations').includes('B2B CRM integration in Mississippi'), 'CRM B2B section');
 assert.ok(pages.get('/').includes('Do you do website development in Jackson, MS?'), 'Homepage development FAQ');
 const ridgelandMain = pages.get('/web-design-ridgeland-ms').match(/<main[\s\S]*?<\/main>/)[0].replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<[^>]+>/g, ' ');

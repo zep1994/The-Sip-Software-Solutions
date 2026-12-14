@@ -92,6 +92,10 @@ const homeFaqs = [
               "Yes. Web design plans the layout, navigation, and how your services are presented. Web development builds that plan into working pages, forms, and links. Both are part of a Jackson website project. The website plan is $85/mo with no setup fee, no contract, cancel anytime, and the page list is confirmed in your proposal.",
             ],
             [
+              "How much does website development cost in Jackson, MS?",
+              "The Sip Web Studio builds, hosts and maintains websites for Jackson-area businesses. The plan is $85/mo, no setup fee, no contract, cancel anytime.",
+            ],
+            [
               "Can you redesign my existing website?",
               "Yes. We can review your current website, keep what serves your business, and improve the design, content, mobile experience, and SEO foundation.",
             ],
@@ -216,6 +220,16 @@ export default function Home() {
         </div>
         <p className="service-intro">Support your website after launch with <Link href="/services/local-seo">local SEO</Link> and <Link href="/services/website-care">website maintenance</Link>. For a connected website and inquiry workflow, explore the <Link href="/services/business-growth-system">Business Growth System</Link>.</p>
       </section>
+      <section className="section wrap" aria-labelledby="website-development-jackson">
+        <div className="section-heading">
+          <div>
+            <p className="eyebrow">Website development</p>
+            <h2 id="website-development-jackson">Website development in Jackson, MS</h2>
+          </div>
+        </div>
+        <p>The Sip Web Studio builds, hosts and maintains websites for Jackson-area businesses. The plan is $85/mo, no setup fee, no contract, cancel anytime.</p>
+        <p>See <Link href="/services/website-design">website design and development</Link>, and the city pages for <Link href="/web-design-ridgeland-ms">Ridgeland</Link>, <Link href="/web-design-madison-ms">Madison</Link>, <Link href="/web-design-brandon-ms">Brandon</Link>, and <Link href="/web-design-flowood-ms">Flowood</Link>.</p>
+      </section>
       <section className="section wrap" aria-labelledby="local-web-design">
         <div className="section-heading">
           <div><p className="eyebrow">Serving the Jackson metro</p><h2 id="local-web-design">Small business websites.<br /><em>Built around your services.</em></h2></div>
@@ -252,7 +266,7 @@ export default function Home() {
               <h3><Link href={serviceHref(slugs[0])}>{t}</Link></h3>
               <p>{d}</p>
               <ul className="home-service-links">
-                {slugs.filter(slug => !["essential-care", "business-care", "local-growth"].includes(slug)).map(slug => {
+                {slugs.map(slug => {
                   const service = services.find(item => item.slug === slug);
                   return <li key={slug}><Link href={serviceHref(slug)}>{service.title} ↗</Link></li>;
                 })}
