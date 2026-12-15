@@ -42,8 +42,7 @@ function storeRecord(record) {
       return;
     }
   } catch {
-    // The Analytics Engine binding exists on the Cloudflare Worker.
-    // Local Next.js has no binding, so the same record is logged below.
+    // No Analytics Engine binding is configured. Workers Logs receives the JSON below.
   }
   console.log(JSON.stringify(record));
 }

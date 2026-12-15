@@ -20,12 +20,6 @@
   "images": {
     "binding": "IMAGES"
   },
-  "analytics_engine_datasets": [
-    {
-      "binding": "SIP_LEADS",
-      "dataset": "sip_leads"
-    }
-  ],
   "routes": [
     {
       "pattern": "thesipwebstudio.com",
