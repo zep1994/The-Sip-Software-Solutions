@@ -3,6 +3,8 @@ export default function sitemap() {
   const base = "https://thesipwebstudio.com";
   const previous = "2026-11-18";
   const revised = "2026-12-07";
+  const storyRevised = "2026-12-15";
+  const storyPaths = new Set(["/about", "/contact"]);
   const revisedPaths = new Set([
     "/",
     "/about",
@@ -29,6 +31,7 @@ export default function sitemap() {
     { url: `${base}/work/magnolia-mergers-acquisitions`, changeFrequency: "monthly", priority: 0.8 },
   ].map(entry => {
     const path = new URL(entry.url).pathname.replace(/\/$/, "") || "/";
-    return { ...entry, lastModified: revisedPaths.has(path) ? revised : previous };
+    const lastModified = storyPaths.has(path) ? storyRevised : revisedPaths.has(path) ? revised : previous;
+    return { ...entry, lastModified };
   });
 }
