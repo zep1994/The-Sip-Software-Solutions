@@ -42,7 +42,7 @@ function storeRecord(record) {
       return;
     }
   } catch {
-    // No Analytics Engine binding is configured. Workers Logs receives the JSON below.
+    // Outside the Worker, or before SIP_LEADS is deployed, Workers Logs receives the JSON below.
   }
   console.log(JSON.stringify(record));
 }

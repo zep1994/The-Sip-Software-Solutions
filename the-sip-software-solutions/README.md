@@ -249,26 +249,15 @@ https://thesipwebstudio.com/?utm_source=outreach&utm_medium=email&utm_campaign=b
 
 Phone clicks, email clicks, Google listing clicks, and form submits are sent with `navigator.sendBeacon` to `POST /api/track`. Each event stores the event name, the page path, the source label, the four UTM values, the landing path, and a timestamp. It does not store IP addresses, names, email addresses, or message text.
 
-The route writes those events to the Analytics Engine dataset `sip_leads` when a `SIP_LEADS` binding is present. That binding is not in `wrangler.jsonc`. The Cloudflare Workers Build failed while the binding was in the config, and the log is only on the Cloudflare dashboard, so events are logged with `console.log` as structured JSON for Workers Logs. Read them in the Worker’s logs for `the-sip-software-solutions`. A record looks like:
+The route writes those events to the Analytics Engine dataset `sip_leads` through the `SIP_LEADS` binding in `wrangler.jsonc`. Wrangler creates that dataset on deploy when the account can. If a deploy says the dataset is missing, create an Analytics Engine dataset named `sip_leads` in the Cloudflare dashboard and deploy again. No other dashboard step is required before deploy.
+
+When the binding is not available, including local `next dev`, the same record is logged with `console.log` as structured JSON for Workers Logs:
 
 ```json
 {"event":"form_submit","path":"/contact","landingPath":"/web-design-madison-ms","source":"Google organic","utm_source":"outreach","utm_medium":"email","utm_campaign":"batch12","utm_content":"","timestamp":1797351321746}
 ```
 
-To switch from Workers Logs to Analytics Engine, create a dataset named `sip_leads` in the Cloudflare dashboard, add this binding to `wrangler.jsonc`, and deploy yourself:
-
-```jsonc
-"analytics_engine_datasets": [
-  {
-    "binding": "SIP_LEADS",
-    "dataset": "sip_leads"
-  }
-]
-```
-
-No other dashboard step is required for the current Workers Logs path.
-
-After that binding is deployed, query the dataset with an API token that has Account Analytics Read:
+After deploy, query the dataset with an API token that has Account Analytics Read:
 
 ```bash
 curl "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/analytics_engine/sql" \
