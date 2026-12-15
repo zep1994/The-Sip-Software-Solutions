@@ -2,6 +2,7 @@
 
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
+import { captureLeadContext, isGoogleListingHref, trackEvent } from "./leadAttribution.js";
 
 // Set this in the build environment when a GA4 property exists.
 // Leave it unset until then: no analytics script is requested.
@@ -60,6 +61,10 @@ export default function Analytics() {
   const pathname = usePathname();
 
   useEffect(() => {
+    captureLeadContext();
+  }, []);
+
+  useEffect(() => {
     if (!ensureConfigured()) return;
     window.gtag("event", "page_view", {
       page_path: pathname,
@@ -69,15 +74,18 @@ export default function Analytics() {
   }, [pathname]);
 
   useEffect(() => {
-    if (!ENABLED) return;
     function onClick(event) {
       const link = event.target.closest?.("a[href]");
       if (!link) return;
       const href = link.getAttribute("href") || "";
       if (href.startsWith("tel:")) {
+        trackEvent("tel_click");
         trackLead("phone_click", { method: "tel", link_url: href });
       } else if (href.startsWith("mailto:")) {
+        trackEvent("mailto_click");
         trackLead("email_click", { method: "mailto", link_url: href.split("?")[0] });
+      } else if (isGoogleListingHref(href)) {
+        trackEvent("google_listing_click");
       }
     }
     document.addEventListener("click", onClick);

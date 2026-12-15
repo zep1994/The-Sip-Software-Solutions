@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
 import { trackLead } from "./Analytics";
+import { captureLeadContext, inquirySourceText, trackEvent } from "./leadAttribution.js";
 import { services } from "./services/data";
 export default function ContactForm({ initialService = "Not sure — free growth review" }) {
   const [opened, setOpened] = useState(false);
@@ -11,9 +12,10 @@ export default function ContactForm({ initialService = "Not sure — free growth
       `Business growth inquiry from ${data.get("name")}`,
     );
     const body = encodeURIComponent(
-      `Hello The Sip Web Studio,\n\nName: ${data.get("name")}\nEmail: ${data.get("email")}\nBusiness: ${data.get("business")}\nService: ${data.get("service")}\nWebsite: ${data.get("website")}\n\nProject details:\n${data.get("message")}`,
+      `Hello The Sip Web Studio,\n\nName: ${data.get("name")}\nEmail: ${data.get("email")}\nBusiness: ${data.get("business")}\nService: ${data.get("service")}\nWebsite: ${data.get("website")}\n\nProject details:\n${data.get("message")}\n\n${inquirySourceText(captureLeadContext())}`,
     );
     trackLead("contact_form_submit", { method: "mailto_draft" });
+    trackEvent("form_submit");
     window.location.href = `mailto:thesipsoftwaresolutions@gmail.com?subject=${subject}&body=${body}`;
     setOpened(true);
   }

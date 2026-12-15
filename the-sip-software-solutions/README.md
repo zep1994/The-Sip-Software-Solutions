@@ -217,3 +217,55 @@ The Sip Software Solutions
 The Sip Software Solutions
 
 Websites built for Mississippi businesses.
+
+---
+
+## Lead tracking
+
+First-party only. On the first page view in a browser tab, a small script stores the landing path, the referrer host, a source label, and any UTM parameters in `sessionStorage`. No cookie is set and no third-party account is called, so no cookie banner is required.
+
+Source labels:
+
+- `Google organic` — a Google host, and the referrer is not a Maps or Business Profile URL
+- `Google maps/business profile` — Google Maps, a Business Profile URL, or a Google referrer that includes a Maps or profile signal
+- `direct` — no referrer, or the visitor came from this site
+- `other` — any other referrer host
+
+The contact form adds those fields to the email draft. An organic visit that started on the Madison page looks like this:
+
+```text
+Source: Google organic, landed on /web-design-madison-ms
+```
+
+When the link was tagged, a second line is added, for example `UTM: source=outreach, medium=email, campaign=batch12`.
+
+Tag outreach links before you send them:
+
+```text
+https://thesipwebstudio.com/?utm_source=outreach&utm_medium=email&utm_campaign=batch12
+```
+
+`utm_content` is optional. The same query string works on any page, such as `/web-design-madison-ms?utm_source=outreach&utm_medium=email&utm_campaign=batch12`.
+
+Phone clicks, email clicks, Google listing clicks, and form submits are sent with `navigator.sendBeacon` to `POST /api/track`. The Worker writes them to the Analytics Engine dataset `sip_leads` through the `SIP_LEADS` binding in `wrangler.jsonc`. Each point stores the event name, the page path, the source label, the four UTM values, the landing path, and a timestamp. It does not store IP addresses, names, email addresses, or message text.
+
+If the binding is not available (local `next dev`, or a deploy that has not picked up `wrangler.jsonc` yet), the route logs the same record with `console.log` as structured JSON for Workers Logs.
+
+Deploy with the usual OpenNext command. Wrangler creates the `sip_leads` dataset from that binding. No dashboard step is required before deploy. If a deploy says the dataset is missing, create an Analytics Engine dataset named `sip_leads` in the Cloudflare dashboard, then deploy again.
+
+To read the events, create an API token with Account Analytics Read and run:
+
+```bash
+curl "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/analytics_engine/sql" \
+  --header "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
+  --data "SELECT timestamp, blob1 AS event, blob2 AS path, blob3 AS source, blob4 AS utm_source, blob5 AS utm_medium, blob6 AS utm_campaign, blob7 AS utm_content, blob8 AS landing_path, double1 AS recorded_ms FROM sip_leads WHERE timestamp > NOW() - INTERVAL '30' DAY ORDER BY timestamp DESC LIMIT 100"
+```
+
+At higher volume Cloudflare samples writes. Use `_sample_interval` when you need a count:
+
+```sql
+SELECT blob1 AS event, SUM(_sample_interval) AS events
+FROM sip_leads
+WHERE timestamp > NOW() - INTERVAL '30' DAY
+GROUP BY event
+```

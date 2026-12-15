@@ -897,3 +897,29 @@ em {
 }
 
 .business-contact { font-style: normal; margin-block: 1rem; }
+.founder-portrait {
+  width: min(250px, 100%);
+  height: auto;
+  margin-top: 28px;
+  border-top: 3px solid var(--copper);
+  background: #e4e8dc;
+}
+.story-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  margin-top: 22px;
+}
+.story-links a {
+  font-size: 13px;
+  font-weight: 600;
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 4px;
+}
+.about-cta { margin-top: 36px; }
+.contact-faq {
+  margin-top: 20px;
+  padding-top: 36px;
+  border-top: 1px solid var(--line);
+}
+.contact-faq h2 { margin-bottom: 8px; }

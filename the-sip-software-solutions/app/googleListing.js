@@ -10,3 +10,20 @@ export const openingHoursSpecification = [
     closes: "17:00",
   },
 ];
+
+function clockLabel(value) {
+  const [hourText, minute] = value.split(":");
+  const hour = Number(hourText);
+  const suffix = hour >= 12 ? "PM" : "AM";
+  const twelve = hour % 12 || 12;
+  return `${twelve}:${minute} ${suffix}`;
+}
+
+export function formatOpeningHours(spec = openingHoursSpecification) {
+  const entry = spec[0];
+  const days = entry.dayOfWeek;
+  const span = days.length === 7 && days[0] === "Monday" && days[6] === "Sunday"
+    ? "Monday–Sunday"
+    : days.join(", ");
+  return `${span}, ${clockLabel(entry.opens)}–${clockLabel(entry.closes)}`;
+}
