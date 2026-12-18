@@ -54,7 +54,7 @@ export default function About() {
       <div className="case-grid">
         <h2>How Sip works</h2>
         <div>
-          <p>The website plan is $85/mo with no setup fee, no contract, cancel anytime. It includes a custom website, hosting, a free domain for the first year, basic Google and local SEO upkeep, and support. Up to 3 changes a month are included, then $75/hr. Sip Office, CRM integrations, AI automation, and advanced local SEO are quoted separately.</p>
+          <p>One flat monthly fee covers the online tech Wes handles for your business. Essential is $45/mo, Dedicated is $65/mo, and Priority is $85/mo, with no setup fee, no long-term contract, cancel anytime. Every plan includes a custom website, hosting, a domain for the first year, Google Business Profile setup, and contact forms. Dedicated adds a 24-hour turnaround, monthly upkeep, and ongoing small-business automations. Priority adds on-call access to Wes and same-day handling. Heavy custom software and full CRM migrations are separate quotes. Sip Office Starter is $499 setup plus $79/mo support. Sip Office Pro is $1,250 setup plus $149/mo support, built on Odoo, and Odoo’s own fees are separate.</p>
           <p>After you write, I read what you sent and suggest a practical scope. There is no obligation to buy. If we go ahead, the proposal names the pages, the revisions, and the handoff before development begins. You can follow the work because you are talking to the person doing it.</p>
           <p>Here is where to read the plan, see the cities, or start a project.</p>
           <div className="story-links">

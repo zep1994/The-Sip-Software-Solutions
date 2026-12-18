@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import ContactForm from "./ContactForm";
 import LeadDemo from "./LeadDemo";
+import { buyout, covered, plans, positioning, separateQuotes, turnaround, websiteCostAnswer } from "./plans";
 import { services, serviceGroups, serviceHref } from "./services/data";
 
 const exampleSites = [
@@ -39,49 +40,10 @@ const exampleSites = [
   },
 ];
 
-const packages = [
-  {
-    title: "Sip Office",
-    price: "$499",
-    suffix: "",
-    note: "Starter setup",
-    eyebrow: "Optional add-on",
-    description: "Leads and customers in one place, or with invoicing and scheduling. Built on Odoo; you own your license, and Odoo's own fees are separate.",
-    items: ["Sip Office Starter: $499 setup + $79/mo support", "One place to track leads and customers", "Sip Office Pro: $1,250 setup + $149/mo support", "Leads, invoicing, and scheduling together"],
-    href: "/services/crm-integrations",
-  },
-  {
-    title: "Website plan",
-    price: "$85",
-    suffix: "/mo",
-    note: "No setup fee. Or prepay $850/year, which is 2 months free.",
-    eyebrow: "No contract, cancel anytime",
-    description: "A custom website, hosting, and the care that keeps it current.",
-    items: [
-      "Custom website build",
-      "Hosting and support",
-      "Free domain for the first year",
-      "Up to 3 changes a month are included, then $75/hr",
-      "Basic Google and local SEO upkeep",
-    ],
-    href: "/services/website-design",
-    featured: true,
-  },
-  {
-    title: "AI & local SEO",
-    price: "Quote",
-    suffix: "",
-    note: "Custom quote",
-    eyebrow: "Optional add-on",
-    description: "Automation and deeper local search work, quoted to the job.",
-    items: ["AI automation", "Advanced local SEO", "Google Business Profile growth", "Scoped after a free consult"],
-    href: "/services/ai-automation",
-  },
-];
 const homeFaqs = [
             [
-              "What is included for $85/mo?",
-              "The website plan is $85/mo with no setup fee, no contract, cancel anytime. It includes a custom website build, hosting, a free domain for the first year, basic Google and local SEO upkeep, and support. Up to 3 changes a month are included, then $75/hr. Your proposal confirms the page list, content responsibilities, and revisions.",
+              "What do the monthly plans include?",
+              websiteCostAnswer,
             ],
             [
               "What is the difference between web design and web development?",
@@ -89,19 +51,19 @@ const homeFaqs = [
             ],
             [
               "Do you do website development in Jackson, MS?",
-              "Yes. Web design plans the layout, navigation, and how your services are presented. Web development builds that plan into working pages, forms, and links. Both are part of a Jackson website project. The website plan is $85/mo with no setup fee, no contract, cancel anytime, and the page list is confirmed in your proposal.",
+              "Yes. Web design plans the layout, navigation, and how your services are presented. Web development builds that plan into working pages, forms, and links. Both are part of a Jackson website project. Essential is $45/mo, Dedicated is $65/mo, and Priority is $85/mo, with no setup fee and no long-term contract. The page list is confirmed in your proposal.",
             ],
             [
               "How much does website development cost in Jackson, MS?",
-              "The Sip Web Studio builds, hosts and maintains websites for Jackson-area businesses. The plan is $85/mo, no setup fee, no contract, cancel anytime.",
+              "The Sip Web Studio builds, hosts, and maintains websites for Jackson-area businesses. Essential is $45/mo, Dedicated is $65/mo, and Priority is $85/mo, with no setup fee, no long-term contract, cancel anytime.",
             ],
             [
               "Can you redesign my existing website?",
-              "Yes. We can review your current website, keep what serves your business, and improve the design, content, mobile experience, and SEO foundation.",
+              "Yes. We can review your current website, keep what serves your business, and improve the design, content, mobile experience, and SEO foundation. A redesign uses the same Essential, Dedicated, or Priority plan.",
             ],
             [
               "What does SEO setup include?",
-              "Page titles and descriptions, a clear heading structure, crawlable content, a sitemap, and performance considerations. Ongoing SEO can build on that foundation with useful content and search performance reviews.",
+              "Page titles and descriptions, a clear heading structure, crawlable content, a sitemap, and performance considerations. Google Business Profile setup is included on every plan. Dedicated and Priority add monthly upkeep for speed, SEO, and your Google listing.",
             ],
             [
               "Can you guarantee a top Google ranking?",
@@ -109,19 +71,23 @@ const homeFaqs = [
             ],
             [
               "Do you offer support after launch?",
-              "Yes. Support, hosting, and basic Google and local SEO upkeep are included in the $85/mo plan. Up to 3 changes a month are included, then $75/hr. Advanced work is a custom quote.",
+              `Yes. Hosting and support are included on every plan. ${turnaround} Heavy custom software is a separate quote.`,
             ],
             [
-              "What counts as a change?",
-              "One update like swapping text or photos, adding a menu item, or updating hours.",
+              "How fast are changes handled?",
+              turnaround,
+            ],
+            [
+              "What is not included?",
+              `${covered} ${separateQuotes}`,
             ],
             [
               "What happens if I cancel?",
-              "Your domain is always registered in your name. If you cancel, the site and hosting stay with The Sip; you can buy a full site export for $500 before month 6, $250 in months 6–11, or free after 12 months.",
+              buyout,
             ],
           ];
-const homeTitle = "Web Design Jackson, MS | Websites $85/mo | The Sip Web Studio";
-const homeDescription = "Custom web design and web development for Jackson, MS small businesses. Mobile-friendly websites, redesigns, and SEO foundations. Websites are $85/mo with no setup fee.";
+const homeTitle = "Web Design Jackson, MS | From $45/mo | The Sip Web Studio";
+const homeDescription = "Custom web design and web development for Jackson, MS small businesses. Mobile-friendly websites, redesigns, and SEO foundations. Plans from $45/mo with no setup fee.";
 const websiteServices = [
   ["Custom website design", "Plan your pages, navigation, typography, and images around your services. Give visitors a clear explanation of your business and an easy path to request an estimate.", "Website development in Jackson, MS", "#website-process"],
   ["Web development", "Turn the design into a working website with responsive layouts, service pages, and contact forms. Review page delivery, navigation, and the inquiry process before launch.", "Explore web development", "#included"],
@@ -159,7 +125,7 @@ export default function Home() {
             Custom website design, web development, and website redesign for Jackson small businesses. Give customers clear service information, a mobile-friendly experience, and a straightforward way to contact you.
           </p>
           <p>
-            Work directly with Wes from page planning and design through development and launch. The website plan is $85/mo with no setup fee: a custom website, hosting, a free domain for the first year, basic Google and local SEO upkeep, and support, with no contract, cancel anytime. Up to 3 changes a month are included, then $75/hr.
+            Work directly with Wes from page planning and design through development and launch. {positioning} Essential is $45/mo, Dedicated is $65/mo, and Priority is $85/mo.
           </p>
           <div className="actions">
             <a className="button" href="#contact">
@@ -227,7 +193,7 @@ export default function Home() {
             <h2 id="website-development-jackson">Website development in Jackson, MS</h2>
           </div>
         </div>
-        <p>The Sip Web Studio builds, hosts and maintains websites for Jackson-area businesses. The plan is $85/mo, no setup fee, no contract, cancel anytime.</p>
+        <p>The Sip Web Studio builds, hosts, and maintains websites for Jackson-area businesses. Essential is $45/mo, Dedicated is $65/mo, and Priority is $85/mo, with no setup fee and no long-term contract.</p>
         <p>See <Link href="/services/website-design">website design and development</Link>, and the city pages for <Link href="/web-design-ridgeland-ms">Ridgeland</Link>, <Link href="/web-design-madison-ms">Madison</Link>, <Link href="/web-design-brandon-ms">Brandon</Link>, and <Link href="/web-design-flowood-ms">Flowood</Link>.</p>
       </section>
       <section className="section wrap" aria-labelledby="local-web-design">
@@ -256,7 +222,7 @@ export default function Home() {
             </h2>
           </div>
           <p>
-            Explore website design, local search support, and the care included with the website plan. If a website inquiry should create a customer record instead of another copy-and-paste task, see our <Link href="/services/crm-integrations">CRM integration services in Jackson, MS</Link>. For after-hours questions, missed calls, and follow-up, see <Link href="/services/ai-automation">AI automation for small businesses in Jackson, MS</Link>.
+            Explore website design, local search support, and the care included with Essential, Dedicated, and Priority. If a website inquiry should create a customer record instead of another copy-and-paste task, see our <Link href="/services/crm-integrations">CRM integration services in Jackson, MS</Link>. For after-hours questions, missed calls, and follow-up, see <Link href="/services/ai-automation">AI automation for small businesses in Jackson, MS</Link>.
           </p>
         </div>
         <div className="services-grid">
@@ -275,7 +241,7 @@ export default function Home() {
           ))}
         </div>
       </section>
-      <section className="quick-start section wrap"><div className="section-heading"><div><p className="eyebrow">Optional add-ons</p><h2>Small step.<br /><em>Useful change.</em></h2></div><p>The website plan is $85/mo. Sip Office Starter and Sip Office Pro are set packages. Built on Odoo; you own your license, and Odoo's own fees are separate. AI automation and advanced local SEO stay a custom quote.</p></div><div className="pricing-grid">{[["Sip Office Starter", "$499", "One place to track leads and customers. $79/mo support.", "crm-integrations"], ["Sip Office Pro", "$1,250", "Leads, invoicing, and scheduling together. $149/mo support.", "crm-integrations"], ["AI automation", "Quote", "A website assistant, missed-call follow-up, and owner training.", "ai-automation"], ["Advanced local SEO", "Quote", "Google Business Profile growth and local SEO beyond basic upkeep.", "local-seo"]].map(([title, price, description, slug]) => <article key={title}><p className="eyebrow">{price === "Quote" ? "Custom quote" : "Add-on package"}</p><h3>{title}</h3><p className="price">{price}</p><p>{description}</p><div className="actions"><Link className="text-link" href={`/services/${slug}`}>See what’s included ↗</Link></div></article>)}</div><p className="small service-intro">Basic Google and local SEO upkeep is included in the website plan. <Link className="text-link" href="/services">Browse all services, including reviews, booking, and AI ↗</Link></p></section>
+      <section className="quick-start section wrap"><div className="section-heading"><div><p className="eyebrow">Optional add-ons</p><h2>Small step.<br /><em>Useful change.</em></h2></div><p>Monthly plans are Essential at $45/mo, Dedicated at $65/mo, and Priority at $85/mo. Sip Office Starter and Sip Office Pro are set packages. Built on Odoo; you own your license, and Odoo’s own fees are separate. Heavy custom software, full CRM migrations, and larger automation projects stay a custom quote.</p></div><div className="pricing-grid">{[["Sip Office Starter", "$499", "One place to track leads and customers. $79/mo support.", "crm-integrations"], ["Sip Office Pro", "$1,250", "Leads, invoicing, and scheduling together. $149/mo support.", "crm-integrations"], ["AI automation", "Quote", "A website assistant, missed-call follow-up, and owner training. Quoted separately from the monthly plans.", "ai-automation"], ["Larger local SEO", "Quote", "Search and listing work beyond the monthly upkeep on Dedicated and Priority.", "local-seo"]].map(([title, price, description, slug]) => <article key={title}><p className="eyebrow">{price === "Quote" ? "Custom quote" : "Add-on package"}</p><h3>{title}</h3><p className="price">{price}</p><p>{description}</p><div className="actions"><Link className="text-link" href={`/services/${slug}`}>See what’s included ↗</Link></div></article>)}</div><p className="small service-intro">Google Business Profile setup is included on every plan. Monthly upkeep for speed, SEO, and your Google listing is included on Dedicated and Priority. <Link className="text-link" href="/services">Browse all services, including reviews, booking, and automation ↗</Link></p></section>
       <section id="portfolio" className="work-section section">
         <div className="wrap">
           <div className="section-heading">
@@ -457,18 +423,17 @@ export default function Home() {
             <div>
               <p className="eyebrow">An investment in your business</p>
               <h2>
-                A good fit.
+                All your online tech.
                 <br />
-                <em>A clear starting point.</em>
+                <em>One flat monthly fee.</em>
               </h2>
             </div>
             <p>
-              One website plan. No setup fee. Add-ons are quoted for the
-              work you actually need.
+              {positioning} The difference between plans is how fast Wes responds.
             </p>
           </div>
           <div className="pricing-grid">
-            {packages.map((plan) => (
+            {plans.map((plan) => (
               <article className={plan.featured ? "featured" : ""} key={plan.title}>
                 <p className="eyebrow">{plan.eyebrow}</p>
                 <h3>{plan.title}</h3>
@@ -492,12 +457,12 @@ export default function Home() {
               </article>
             ))}
           </div>
-          <p className="small service-intro">The website plan is $85/mo with no setup fee, no contract, cancel anytime. It includes the custom website, hosting, a free domain for the first year, basic Google and local SEO upkeep, and support. Up to 3 changes a month are included, then $75/hr. Sip Office Starter is $499 setup plus $79/mo support. Sip Office Pro is $1,250 setup plus $149/mo support. Built on Odoo; you own your license, and Odoo's own fees are separate. Other CRM work, AI automation, and advanced local SEO are custom quotes. No guaranteed leads or rankings. Your domain is always registered in your name. If you cancel, the site and hosting stay with The Sip; you can buy a full site export for $500 before month 6, $250 in months 6–11, or free after 12 months. A written scope is confirmed before development.</p>
+          <p className="small service-intro">{covered} {separateQuotes} No guaranteed leads or rankings. {buyout} A written scope is confirmed before development.</p>
           <div className="care-row">
             <div>
               <h3>A little care goes a long way.</h3>
               <p>
-                Included every month: hosting, basic Google and local SEO upkeep, and support. Up to 3 changes a month are included, then $75/hr. The first year of the domain is included.
+                Every plan includes hosting, a domain for the first year, Google Business Profile setup, contact forms, and support. Dedicated and Priority add monthly upkeep for speed, SEO, and your Google listing. {turnaround}
               </p>
             </div>
             <Link className="text-link" href="/services/website-care">

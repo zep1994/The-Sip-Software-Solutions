@@ -1,6 +1,7 @@
 import Analytics from "./Analytics";
 import BusinessContact from "./BusinessContact";
 import { googleMapsUrl, googleProfileUrl, googleReviewUrl, openingHoursSpecification } from "./googleListing";
+import { planOffers } from "./plans";
 import "./globals.css";
 import Link from "next/link";
 
@@ -71,23 +72,8 @@ const schema = {
       hasMap: googleMapsUrl,
       openingHoursSpecification,
       logo: "https://thesipwebstudio.com/studio-icon.svg",
-      priceRange: "$85/mo",
-      makesOffer: {
-        "@type": "Offer",
-        name: "Website plan",
-        description: "Custom website build, hosting, a free domain for the first year, basic Google and local SEO upkeep, and support. Up to 3 changes a month are included, then $75/hr. No setup fee. No contract, cancel anytime. Or prepay $850/year, which is 2 months free. Your domain is always registered in your name. If you cancel, the site and hosting stay with The Sip; you can buy a full site export for $500 before month 6, $250 in months 6–11, or free after 12 months.",
-        price: "85.00",
-        priceCurrency: "USD",
-        url: "https://thesipwebstudio.com/#pricing",
-        priceSpecification: {
-          "@type": "UnitPriceSpecification",
-          price: "85.00",
-          priceCurrency: "USD",
-          unitText: "month",
-          billingDuration: 1,
-          referenceQuantity: { "@type": "QuantitativeValue", value: 1, unitCode: "MON" },
-        },
-      },
+      priceRange: "$45–$85/mo",
+      makesOffer: planOffers,
       founder: { "@id": "https://thesipwebstudio.com/about#wes" },
       areaServed: [
         "Jackson, Mississippi",
@@ -99,7 +85,7 @@ const schema = {
         "Clinton, Mississippi",
       ],
       description:
-        "Independent web design and development studio serving small businesses in Jackson and surrounding Mississippi communities.",
+        "Independent web design and development studio serving small businesses in Jackson and surrounding Mississippi communities. One flat monthly fee, from $45/mo to $85/mo, covers the online business tech Wes handles. No setup fee and no long-term contract.",
       hasOfferCatalog: {
         "@type": "OfferCatalog",
         name: "Small business technology services",
