@@ -101,15 +101,21 @@ We combine modern web design with practical business strategy to create websites
 
 ---
 
-## 💳 Website plan
+## 💳 Monthly plans
 
-One subscription replaces the old one-time packages and care tiers.
+One flat monthly fee for the online business tech Wes handles: website, hosting, first-year domain, Google Business Profile, contact forms, booking and CRM links, and simple automations. No setup fee. No long-term contract. Cancel anytime. The difference between plans is response speed.
 
 | Plan | Price | Includes |
 |------|-------|----------|
-| **Website plan** | **$85/month** | Custom website build · Hosting · Free domain for the first year · Up to 3 changes a month are included, then $75/hr · Basic Google and local SEO upkeep · Support. No setup fee. No contract, cancel anytime. Or prepay $850/year, which is 2 months free. |
+| **Essential** | **$45/month** | Website built, hosted, and managed · Domain for the first year · Google Business Profile setup · Contact forms · Change requests queued for 2–3 business days · Site-down or broken-form emergencies fixed immediately |
+| **Dedicated** | **$65/month** | Everything in Essential · 24-hour turnaround · Proactive monthly upkeep for speed, SEO, and Google listing updates · Ongoing small-business automations |
+| **Priority** | **$85/month** | Everything in Dedicated · Direct on-call access to Wes, 7 AM–9 PM CT, plus true emergencies · Same-day priority handling |
 
-Optional add-ons: Sip Office Starter is $499 setup plus $79/mo support, one place to track leads and customers. Sip Office Pro is $1,250 setup plus $149/mo support, with leads, invoicing, and scheduling together. Built on Odoo; you own your license, and Odoo's own fees are separate. Other CRM work, AI automation, and advanced local SEO are a custom quote.
+The fee covers everything Sip builds, hosts, or connects. It does not cover office IT such as printers, Wi-Fi, or desktop hardware. Heavy custom software and full CRM migrations are separate quotes.
+
+Sip Office Starter is $499 setup plus $79/mo support, one place to track leads and customers. Sip Office Pro is $1,250 setup plus $149/mo support, with leads, invoicing, and scheduling together. Built on Odoo; you own your license, and Odoo's own fees are separate.
+
+Your domain is always registered in your name. If you cancel, the site and hosting stay with The Sip. A full site export is $500 before month 6, $250 in months 6–11, or free after 12 months.
 
 ---
 

@@ -2,6 +2,7 @@ import BusinessContact from "../BusinessContact";
 import ContactForm from "../ContactForm";
 import FaqJsonLd from "../FaqJsonLd";
 import { googleMapsUrl, googleReviewUrl, formatOpeningHours } from "../googleListing";
+import { websiteCostAnswer } from "../plans";
 import { socialMetadata } from "../socialMetadata";
 
 export const metadata = socialMetadata({
@@ -9,8 +10,6 @@ export const metadata = socialMetadata({
   title: "Contact | Web Design in Jackson, MS | The Sip Web Studio",
   description: "Contact Wes at The Sip Web Studio about a website, redesign, or business system for your Jackson metro business.",
 });
-
-const websiteCost = "The website plan is $85/mo with no setup fee, no contract, cancel anytime. It includes a custom website build, hosting, a free domain for the first year, basic Google and local SEO upkeep, and support. Up to 3 changes a month are included, then $75/hr. Your proposal confirms the page list, revisions, and content responsibilities.";
 
 export default function Contact() {
   const hours = formatOpeningHours();
@@ -29,7 +28,7 @@ export default function Contact() {
     ],
     [
       "How much does a website cost?",
-      websiteCost,
+      websiteCostAnswer,
     ],
   ];
   return (

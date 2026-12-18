@@ -57,7 +57,7 @@ export default function CityLanding({ city, path, title, description, faqs, lead
         <h2>Connect your website and local presence</h2>
         <div>
           <p>The Sip Web Studio, 601-812-8079, Jackson, MS 39216. Use that same name, phone number, and city on the website and on an eligible Google Business Profile.</p>
-          <p>We can scope <Link href="/services/local-seo">local SEO in Jackson, MS</Link> with the website or after it. Read <Link href="/services/website-design">website design and development in Jackson, MS</Link> for the plan details: $85/mo, no setup fee, and no contract.</p>
+          <p>We can scope <Link href="/services/local-seo">local SEO in Jackson, MS</Link> with the website or after it. Read <Link href="/services/website-design">website design and development in Jackson, MS</Link> for the plan details: Essential is $45/mo, Dedicated is $65/mo, and Priority is $85/mo, with no setup fee and no long-term contract.</p>
           <p>Nearby pages: <Link href="/web-design-ridgeland-ms">Ridgeland</Link>, <Link href="/web-design-madison-ms">Madison</Link>, <Link href="/web-design-brandon-ms">Brandon</Link>, and <Link href="/web-design-flowood-ms">Flowood</Link>. For a completed Mississippi site, read the <Link href="/work/magnolia-mergers-acquisitions">Magnolia Mergers &amp; Acquisitions case study</Link>.</p>
         </div>
       </div>
