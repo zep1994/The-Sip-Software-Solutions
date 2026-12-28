@@ -37,7 +37,7 @@ export default function Madison() {
         ]],
         ["What the monthly plans include", [
           cityIncludesParagraph,
-          "You keep ownership of your domain. The domain is registered in your name. If you cancel, the site and hosting stay with The Sip; a full site export is $500 before month 6, $250 in months 6–11, or free after 12 months.",
+          "You keep ownership of your domain. The domain is registered in your name. There is no setup fee, no long-term contract, cancel anytime; site export available on request.",
           "If you already have a website, useful addresses can stay. When an address has to change, the scope includes a permanent redirect so existing links still reach you.",
         ]],
       ]}

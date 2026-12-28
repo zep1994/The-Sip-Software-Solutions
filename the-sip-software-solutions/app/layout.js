@@ -99,7 +99,7 @@ const schema = {
           "Review request systems",
           "Appointment automation",
           "Business workflow automation",
-          "AI website assistants",
+          "CRM and software integrations",
           "Custom business systems",
           "Reporting and KPI dashboards",
         ].map((name) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name } })),
