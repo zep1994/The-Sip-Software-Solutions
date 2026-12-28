@@ -77,21 +77,10 @@ const crmMain = pages.get('/services/crm-integrations').match(/<main[\s\S]*?<\/m
 const crmWords = crmMain.trim().split(/\s+/).filter(Boolean);
 assert.ok(crmWords.length >= 1000, `CRM page has ${crmWords.length} words`);
 assert.ok(pages.get('/').includes('>CRM integration services in Jackson, MS<'), 'Homepage promotes CRM integrations');
-assert.ok(pages.get('/services/crm-integrations').includes('Sip Office Starter'), 'Sip Office Starter is on the CRM page');
-assert.ok(crmMain.includes('$499') && crmMain.includes('$79'), 'Sip Office Starter prices are visible');
-assert.ok(crmMain.includes('Sip Office Pro') && crmMain.includes('$1,250') && crmMain.includes('$149'), 'Sip Office Pro prices are visible');
-assert.ok(decode(crmMain).includes("Built on Odoo; you own your license, and Odoo's own fees are separate."), 'Odoo license note is visible');
-assert.ok(!crmMain.includes('Odoo Start') && !crmMain.includes('Odoo Business'), 'CRM package names do not use Odoo');
-const aiMain = pages.get('/services/ai-automation').match(/<main[\s\S]*?<\/main>/)[0]
- .replace(/<script[\s\S]*?<\/script>/g, ' ')
- .replace(/<[^>]+>/g, ' ')
- .replace(/&amp;/g, '&');
-const aiWords = aiMain.trim().split(/\s+/).filter(Boolean);
-assert.ok(aiWords.length >= 900, `AI automation page has ${aiWords.length} words`);
-assert.ok(!/\$\d/.test(aiMain), 'AI automation page has no dollar prices');
-assert.ok(aiMain.includes('Custom quote, after a free 15-minute call'), 'AI pricing line is present');
-assert.ok(pages.get('/').includes('href="/services/ai-automation"'), 'Homepage links to AI automation');
-assert.ok(pages.get('/services').includes('href="/services/ai-automation"'), 'Services listing links to AI automation');
+assert.ok(crmMain.includes('$45') && crmMain.includes('$65') && crmMain.includes('$85'), 'CRM page shows the monthly plan prices');
+assert.ok(!crmMain.includes('$499') && !crmMain.includes('$1,250') && !crmMain.includes('$79') && !crmMain.includes('$149'), 'CRM page has no retired package prices');
+assert.ok(!pages.get('/').includes('href="/services/ai-'), 'Homepage does not link to retired AI routes');
+assert.ok(!pages.get('/services').includes('href="/services/ai-'), 'Services listing does not link to retired AI routes');
 for (const service of primaryServices) assert.ok(pages.get('/').includes(`href="/services/${service.slug}"`), `Homepage links to ${service.slug}`);
 for (const [slug, content] of Object.entries(serviceSearchContent)) {
  const html = pages.get(`/services/${slug}`);
@@ -100,19 +89,21 @@ for (const [slug, content] of Object.entries(serviceSearchContent)) {
 assert.ok(pages.get('/work/magnolia-mergers-acquisitions').includes('href="/services/website-design"'), 'Case study links to website service');
 console.log(`Passed: ${routes.length} generated pages, self canonicals, H1s, metadata, JSON-LD, ${count} internal links/anchors, sitemap coverage, robots sitemap, and organization schema.`);
 
-assert.ok(pages.get('/').includes('<title>Web Design Jackson, MS | Websites $85/mo | The Sip Web Studio</title>'), 'Homepage targets Jackson web design');
-assert.ok(pages.get('/').includes('$85/mo'), 'Homepage shows the monthly plan');
+assert.ok(pages.get('/').includes('<title>Web Design Jackson, MS | From $45/mo | The Sip Web Studio</title>'), 'Homepage targets Jackson web design');
+assert.ok(pages.get('/').includes('$45/mo') && pages.get('/').includes('$65/mo') && pages.get('/').includes('$85/mo'), 'Homepage shows the monthly plans');
 for (const route of ['/', '/services/website-design']) {
-  assert.ok(pages.get(route).includes('3 changes'), `${route}: edit cap is visible`);
-  assert.ok(pages.get(route).includes('$75'), `${route}: hourly rate after the cap is visible`);
   assert.ok(pages.get(route).includes('What happens if I cancel?'), `${route}: cancel FAQ`);
-  assert.ok(pages.get(route).includes('Or prepay $850/year, which is 2 months free.'), `${route}: annual prepay`);
-  assert.ok(pages.get(route).includes('full site export for $500 before month 6'), `${route}: site export terms`);
+  assert.ok(pages.get(route).includes('site export available on request'), `${route}: site export terms`);
 }
-assert.ok(pages.get('/').includes('priceRange":"$85/mo"') || pages.get('/').includes('"priceRange":"$85/mo"'), 'Organization price range is the monthly plan');
-const retiredPrices = ['$750', '$1,500', '$4,500', '$299', '$399', '$199', '$349', '$799', '$79/month', '$149/month', '$299/month'];
+assert.ok(pages.get('/').includes('priceRange":"$45–$85/mo"') || pages.get('/').includes('"priceRange":"$45–$85/mo"'), 'Organization price range is the monthly plans');
+const allowedPrices = new Set(['45', '65', '85']);
 for (const [route, html] of pages) {
-  for (const price of retiredPrices) assert.ok(!html.includes(price), `${route} still shows ${price}`);
+  const visible = html.replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<[^>]+>/g, ' ');
+  for (const match of visible.matchAll(/\$([0-9][0-9,]*)/g)) {
+    const amount = match[1].replaceAll(',', '');
+    assert.ok(allowedPrices.has(amount), `${route} shows $${amount}`);
+  }
+  assert.ok(!html.includes('href="/services/ai-'), `${route} still links to a retired AI route`);
 }
 assert.ok(pages.get('/').includes('href="/services/local-seo"'), 'Homepage links to local SEO');
 assert.ok(pages.get('/services/website-design').includes('Redesign without losing useful pages'), 'Redesign guidance is rendered');
@@ -121,12 +112,12 @@ assert.ok(pages.get('/services/website-design').includes('<title>Website Design 
 assert.ok(pages.get('/services/website-design').includes('Website design &amp; development in Jackson, MS') || pages.get('/services/website-design').includes('Website design & development in Jackson, MS'), 'Website design H1');
 assert.ok(pages.get('/services/website-design').includes('Do you offer website development in Jackson, MS?'), 'Website development FAQ');
 assert.ok(pages.get('/services/local-seo').includes('<title>SEO Jackson, MS | Local SEO &amp; Google Maps | The Sip Web Studio</title>') || pages.get('/services/local-seo').includes('<title>SEO Jackson, MS | Local SEO & Google Maps | The Sip Web Studio</title>'), 'Local SEO title leads with SEO Jackson, MS');
-assert.ok(pages.get('/services/crm-integrations').includes('quoted per job') || pages.get('/services/crm-integrations').includes('Quoted per job'), 'CRM description is quoted per job');
+assert.ok(pages.get('/services/crm-integrations').includes('$45/mo'), 'CRM page is framed around the monthly plans');
 const crmTitle = decode(pages.get('/services/crm-integrations').match(/<title>(.*?)<\/title>/s)?.[1] || '');
 assert.equal(crmTitle, "CRM Integration in Jackson, MS | Salesforce & HubSpot Setup | The Sip Web Studio");
 const crmDescription = decode(pages.get('/services/crm-integrations').match(/<meta name="description" content="([^"]+)"/)?.[1] || '');
 assert.ok(crmDescription.length <= 155, `CRM description is ${crmDescription.length} characters`);
-assert.ok(crmDescription.includes('Jackson, MS') && /quoted per job/i.test(crmDescription), 'CRM description has Jackson and a call to quote');
+assert.ok(crmDescription.includes('Jackson, MS') && crmDescription.includes('$45/mo'), 'CRM description has Jackson and the starting plan price');
 assert.ok(crmDescription.includes('Salesforce') && crmDescription.includes('HubSpot'), 'CRM description names Salesforce and HubSpot');
 assert.ok(pages.get('/services/crm-integrations').includes('B2B CRM integration in Mississippi'), 'CRM B2B section');
 assert.ok(pages.get('/').includes('Do you do website development in Jackson, MS?'), 'Homepage development FAQ');

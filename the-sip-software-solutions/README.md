@@ -111,11 +111,9 @@ One flat monthly fee for the online business tech Wes handles: website, hosting,
 | **Dedicated** | **$65/month** | Everything in Essential · 24-hour turnaround · Proactive monthly upkeep for speed, SEO, and Google listing updates · Ongoing small-business automations |
 | **Priority** | **$85/month** | Everything in Dedicated · Direct on-call access to Wes, 7 AM–9 PM CT, plus true emergencies · Same-day priority handling |
 
-The fee covers everything Sip builds, hosts, or connects. It does not cover office IT such as printers, Wi-Fi, or desktop hardware. Heavy custom software and full CRM migrations are separate quotes.
+The fee covers everything Sip builds, hosts, or connects. It does not cover office IT such as printers, Wi-Fi, or desktop hardware. CRM connections for the tools you already use, including Salesforce and HubSpot, are available with Essential, Dedicated, and Priority.
 
-Sip Office Starter is $499 setup plus $79/mo support, one place to track leads and customers. Sip Office Pro is $1,250 setup plus $149/mo support, with leads, invoicing, and scheduling together. Built on Odoo; you own your license, and Odoo's own fees are separate.
-
-Your domain is always registered in your name. If you cancel, the site and hosting stay with The Sip. A full site export is $500 before month 6, $250 in months 6–11, or free after 12 months.
+Your domain is always registered in your name. There is no setup fee, no long-term contract, cancel anytime; site export available on request.
 
 ---
 

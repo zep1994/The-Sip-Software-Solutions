@@ -70,16 +70,19 @@ export const covered =
   "The fee covers everything Sip builds, hosts, or connects for your business: the website, Google listing, forms, booking and CRM links, and automations. It does not cover office IT such as printers, Wi-Fi, or desktop hardware.";
 
 export const separateQuotes =
-  "Heavy custom software and full CRM migrations are separate quotes. Sip Office Starter is $499 setup plus $79/mo support. Sip Office Pro is $1,250 setup plus $149/mo support, built on Odoo, and Odoo’s own fees are separate.";
+  "CRM connections for the tools you already use, including Salesforce and HubSpot, are available with Essential, Dedicated, and Priority.";
+
+export const cancellation =
+  "No setup fee, no long-term contract, cancel anytime; site export available on request.";
 
 export const buyout =
-  "Your domain is always registered in your name. If you cancel, the site and hosting stay with The Sip; you can buy a full site export for $500 before month 6, $250 in months 6–11, or free after 12 months.";
+  `Your domain is always registered in your name. ${cancellation}`;
 
 export const turnaround =
   "Request a change anytime. Essential handles it in 2–3 business days, Dedicated within 24 hours, and Priority the same day. If the site is down or a contact form is broken, that is fixed immediately on every plan.";
 
 export const seoSplit =
-  "Google Business Profile setup is included on Essential, Dedicated, and Priority. Proactive monthly upkeep for speed, SEO, and Google listing updates is included on Dedicated and Priority. A larger search or listing project beyond that upkeep is a custom quote. Rankings are not guaranteed.";
+  "Google Business Profile setup is included on Essential, Dedicated, and Priority. Proactive monthly upkeep for speed, SEO, and Google listing updates is included on Dedicated and Priority. A larger search or listing project stays on the same monthly plan. Rankings are not guaranteed.";
 
 export const websiteCostAnswer = `${planLine} There is no setup fee, no long-term contract, and you can cancel anytime. Essential includes a custom website, hosting, a domain for the first year, Google Business Profile setup, and contact forms, with changes handled in 2–3 business days. Dedicated adds a 24-hour turnaround, proactive monthly upkeep for speed, SEO, and Google listing updates, and ongoing small-business automations. Priority adds direct on-call access to Wes from 7 AM to 9 PM CT, plus true emergencies, and same-day handling. If the site is down or a form is broken, that is fixed immediately on every plan. Your proposal confirms the page list, revisions, and content responsibilities.`;
 

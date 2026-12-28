@@ -71,7 +71,7 @@ const homeFaqs = [
             ],
             [
               "Do you offer support after launch?",
-              `Yes. Hosting and support are included on every plan. ${turnaround} Heavy custom software is a separate quote.`,
+              `Yes. Hosting and support are included on every plan. ${turnaround}`,
             ],
             [
               "How fast are changes handled?",
@@ -222,7 +222,7 @@ export default function Home() {
             </h2>
           </div>
           <p>
-            Explore website design, local search support, and the care included with Essential, Dedicated, and Priority. If a website inquiry should create a customer record instead of another copy-and-paste task, see our <Link href="/services/crm-integrations">CRM integration services in Jackson, MS</Link>. For after-hours questions, missed calls, and follow-up, see <Link href="/services/ai-automation">AI automation for small businesses in Jackson, MS</Link>.
+            Explore website design, local search support, and the care included with Essential, Dedicated, and Priority. If a website inquiry should create a customer record instead of another copy-and-paste task, see our <Link href="/services/crm-integrations">CRM integration services in Jackson, MS</Link>.
           </p>
         </div>
         <div className="services-grid">
@@ -241,7 +241,7 @@ export default function Home() {
           ))}
         </div>
       </section>
-      <section className="quick-start section wrap"><div className="section-heading"><div><p className="eyebrow">Optional add-ons</p><h2>Small step.<br /><em>Useful change.</em></h2></div><p>Monthly plans are Essential at $45/mo, Dedicated at $65/mo, and Priority at $85/mo. Sip Office Starter and Sip Office Pro are set packages. Built on Odoo; you own your license, and Odoo’s own fees are separate. Heavy custom software, full CRM migrations, and larger automation projects stay a custom quote.</p></div><div className="pricing-grid">{[["Sip Office Starter", "$499", "One place to track leads and customers. $79/mo support.", "crm-integrations"], ["Sip Office Pro", "$1,250", "Leads, invoicing, and scheduling together. $149/mo support.", "crm-integrations"], ["AI automation", "Quote", "A website assistant, missed-call follow-up, and owner training. Quoted separately from the monthly plans.", "ai-automation"], ["Larger local SEO", "Quote", "Search and listing work beyond the monthly upkeep on Dedicated and Priority.", "local-seo"]].map(([title, price, description, slug]) => <article key={title}><p className="eyebrow">{price === "Quote" ? "Custom quote" : "Add-on package"}</p><h3>{title}</h3><p className="price">{price}</p><p>{description}</p><div className="actions"><Link className="text-link" href={`/services/${slug}`}>See what’s included ↗</Link></div></article>)}</div><p className="small service-intro">Google Business Profile setup is included on every plan. Monthly upkeep for speed, SEO, and your Google listing is included on Dedicated and Priority. <Link className="text-link" href="/services">Browse all services, including reviews, booking, and automation ↗</Link></p></section>
+      <section className="quick-start section wrap"><div className="section-heading"><div><p className="eyebrow">Included with your plan</p><h2>One fee.<br /><em>The work around it.</em></h2></div><p>Monthly plans are Essential at $45/mo, Dedicated at $65/mo, and Priority at $85/mo. CRM setup, local search support, and website care are available with those plans. There is no setup fee, no long-term contract, cancel anytime; site export available on request.</p></div><div className="pricing-grid">{[["CRM setup", "Included", "Salesforce, HubSpot, and the CRM you already use, connected from the monthly plans.", "crm-integrations"], ["Local SEO", "Included", "Google Business Profile setup on every plan. Monthly search and listing upkeep on Dedicated and Priority.", "local-seo"], ["Website care", "Included", "Hosting, changes, and support on Essential, Dedicated, and Priority.", "website-care"]].map(([title, price, description, slug]) => <article key={title}><p className="eyebrow">With the monthly plans</p><h3>{title}</h3><p className="price">{price}</p><p>{description}</p><div className="actions"><Link className="text-link" href={`/services/${slug}`}>See what’s included ↗</Link></div></article>)}</div><p className="small service-intro">Google Business Profile setup is included on every plan. Monthly upkeep for speed, SEO, and your Google listing is included on Dedicated and Priority. <Link className="text-link" href="/services">Browse all services, including reviews, booking, and automation ↗</Link></p></section>
       <section id="portfolio" className="work-section section">
         <div className="wrap">
           <div className="section-heading">

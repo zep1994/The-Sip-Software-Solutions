@@ -2,8 +2,8 @@ import { services } from "./services/data.js";
 export default function sitemap() {
   const base = "https://thesipwebstudio.com";
   const previous = "2026-11-18";
-  const revised = "2026-12-07";
-  const storyRevised = "2026-12-15";
+  const revised = "2026-12-28";
+  const storyRevised = "2026-12-28";
   const storyPaths = new Set(["/about", "/contact"]);
   const revisedPaths = new Set([
     "/",
