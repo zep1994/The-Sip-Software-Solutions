@@ -3,6 +3,7 @@ import { useState } from "react";
 import { trackLead } from "./Analytics";
 import { captureLeadContext, inquirySourceText, trackEvent } from "./leadAttribution.js";
 import { services } from "./services/data";
+import { ArrowText } from "@/components/ArrowIcons";
 export default function ContactForm({ initialService = "Not sure — free growth review" }) {
   const [opened, setOpened] = useState(false);
   function handleSubmit(e) {
@@ -67,7 +68,7 @@ export default function ContactForm({ initialService = "Not sure — free growth
         />
       </label>
       <button className="button" type="submit">
-        Draft my free review request ↗
+        <ArrowText>Draft my free review request</ArrowText>
       </button>
       <p className="small">
         This opens a draft in your email app. Send it there to complete your

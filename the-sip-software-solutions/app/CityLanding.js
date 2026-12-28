@@ -3,6 +3,7 @@ import FaqJsonLd from "./FaqJsonLd";
 import { googleMapsUrl, googleProfileUrl, openingHoursSpecification } from "./googleListing";
 import Link from "next/link";
 import { socialMetadata } from "./socialMetadata";
+import { ArrowText } from "@/components/ArrowIcons";
 
 export function cityMetadata({ path, title, description }) {
   return socialMetadata({ path, title, description });
@@ -73,7 +74,7 @@ export default function CityLanding({ city, path, title, description, faqs, lead
         </div>
       </div>
       <BusinessContact />
-      <Link className="button" href="/contact">Discuss your {city} website ↗</Link>
+      <Link className="button" href="/contact"><ArrowText>Discuss your {city} website</ArrowText></Link>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([localBusiness, service, breadcrumb]).replace(/</g, "\\u003c") }} />
     </main>
   );

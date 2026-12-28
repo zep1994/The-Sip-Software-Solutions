@@ -2,6 +2,7 @@ import FaqJsonLd from "../FaqJsonLd";
 import Link from "next/link";
 import { cityTitle, cityWebsiteCost, seoSplit, turnaround } from "../plans";
 import { socialMetadata } from "../socialMetadata";
+import { ArrowText } from "@/components/ArrowIcons";
 
 const description = "Custom website design and development for Ridgeland, MS small businesses. Plans from $45/mo. Work directly with Wes on responsive websites, redesigns, and clear inquiry paths.";
 const faqs = [
@@ -78,7 +79,7 @@ export default function Ridgeland() {
           ))}
         </div>
       </div>
-      <Link className="button" href="/contact">Discuss your Ridgeland website ↗</Link>
+      <Link className="button" href="/contact"><ArrowText>Discuss your Ridgeland website</ArrowText></Link>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb).replace(/</g, "\\u003c") }} />
     </main>
   );

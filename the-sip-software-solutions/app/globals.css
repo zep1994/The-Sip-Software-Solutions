@@ -103,6 +103,9 @@ em {
   font-weight: 600;
 }
 .nav-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38em;
   border: 1px solid var(--ink);
   padding: 12px 22px;
   border-radius: 3px;
@@ -144,7 +147,7 @@ em {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 18px;
+  gap: 0.42em;
   background: var(--ink);
   color: #fff;
   padding: 15px 22px;
@@ -540,7 +543,7 @@ em {
   color: var(--muted);
 }
 .email-link {
-  display: inline-block;
+  display: inline-flex;
   margin: 28px 0;
   overflow-wrap: anywhere;
 }
@@ -923,3 +926,146 @@ em {
   border-top: 1px solid var(--line);
 }
 .contact-faq h2 { margin-bottom: 8px; }
+
+/* Editorial arrow icons: thin strokes, labels underlined, icons kept clear. */
+.icon-arrow {
+  display: inline-block;
+  width: 0.82em;
+  height: 0.82em;
+  flex: 0 0 auto;
+  overflow: visible;
+  stroke-width: 1.5px;
+  opacity: 0.86;
+  vertical-align: -0.08em;
+}
+.icon-arrow path {
+  vector-effect: non-scaling-stroke;
+}
+.arrow-label {
+  min-width: 0;
+}
+.arrow-keep {
+  white-space: nowrap;
+}
+.arrow-text {
+  display: inline;
+}
+.button .arrow-text,
+.nav-cta .arrow-text {
+  display: inline;
+  white-space: nowrap;
+}
+.button .arrow-keep,
+.nav-cta .arrow-keep {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42em;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+.button:has(.icon-arrow),
+.nav-cta:has(.icon-arrow) {
+  display: inline-flex;
+  align-items: center;
+  gap: 0;
+  white-space: nowrap;
+}
+.button .icon-arrow,
+.nav-cta .icon-arrow {
+  display: block;
+  opacity: 0.94;
+  vertical-align: 0;
+}
+.button .arrow-label,
+.nav-cta .arrow-label {
+  border-bottom: 0;
+  padding-bottom: 0;
+  text-decoration: none;
+}
+a:has(.icon-arrow):not(.button):not(.nav-cta) .icon-arrow-up-right,
+a:has(.icon-arrow):not(.button):not(.nav-cta) .icon-arrow-down {
+  margin-left: 0.32em;
+}
+a:has(.icon-arrow):not(.button):not(.nav-cta) .icon-arrow-left {
+  margin-right: 0.32em;
+}
+.text-link:has(.icon-arrow),
+.email-link:has(.icon-arrow),
+.about-grid .text-link:has(.icon-arrow),
+.care-row .text-link:has(.icon-arrow),
+.service-price .text-link:has(.icon-arrow),
+.example-details .text-link:has(.icon-arrow) {
+  display: inline;
+  border-bottom: 0;
+  padding-bottom: 0;
+  text-decoration: none;
+}
+.text-link .arrow-label,
+.email-link .arrow-label,
+.home-service-links .arrow-label,
+.service-jump-links .arrow-label {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+}
+.home-service-links a:has(.icon-arrow),
+.service-jump-links a:has(.icon-arrow),
+.footer a:has(.icon-arrow) {
+  text-decoration: none;
+}
+.price-directory li a:has(.icon-arrow) {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: start;
+}
+.price-directory li a > span:first-child {
+  display: inline;
+}
+.price-directory .icon-arrow {
+  opacity: 0.7;
+}
+.browser-bar span:last-child {
+  display: inline-flex;
+  align-items: center;
+}
+.browser-bar .icon-arrow {
+  width: 9px;
+  height: 9px;
+  opacity: 0.8;
+  vertical-align: 0;
+}
+@media (hover: hover) and (pointer: fine) {
+  .icon-arrow {
+    transition: transform 0.18s ease, opacity 0.18s ease;
+  }
+  a:hover .icon-arrow,
+  button:hover .icon-arrow {
+    opacity: 1;
+  }
+  a:hover .icon-arrow-up-right,
+  button:hover .icon-arrow-up-right {
+    transform: translate(1.5px, -1.5px);
+  }
+  a:hover .icon-arrow-down,
+  button:hover .icon-arrow-down {
+    transform: translateY(1.5px);
+  }
+  a:hover .icon-arrow-right,
+  button:hover .icon-arrow-right {
+    transform: translateX(1.5px);
+  }
+  a:hover .icon-arrow-left,
+  button:hover .icon-arrow-left {
+    transform: translateX(-1.5px);
+  }
+}
+@media (max-width: 750px) {
+  .icon-arrow {
+    width: 0.84em;
+    height: 0.84em;
+  }
+  a:has(.icon-arrow):not(.button):not(.nav-cta) .icon-arrow-up-right,
+  a:has(.icon-arrow):not(.button):not(.nav-cta) .icon-arrow-down {
+    margin-left: 0.28em;
+  }
+}
