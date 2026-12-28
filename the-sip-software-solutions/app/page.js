@@ -6,6 +6,7 @@ import ContactForm from "./ContactForm";
 import LeadDemo from "./LeadDemo";
 import { buyout, covered, plans, positioning, separateQuotes, turnaround, websiteCostAnswer } from "./plans";
 import { services, serviceGroups, serviceHref } from "./services/data";
+import { ArrowText, ArrowUpRight } from "@/components/ArrowIcons";
 
 const exampleSites = [
   {
@@ -129,10 +130,10 @@ export default function Home() {
           </p>
           <div className="actions">
             <a className="button" href="#contact">
-              Discuss your website <span>↗</span>
+              <ArrowText>Discuss your website</ArrowText>
             </a>
             <Link className="text-link" href="/services/website-design">
-              Web design services &amp; pricing ↗
+              <ArrowText>Web design services &amp; pricing</ArrowText>
             </Link>
           </div>
           <div className="hero-note">
@@ -151,7 +152,7 @@ export default function Home() {
             <div className="browser-bar">
               <span>● ● ●</span>
               <span>magnolia-ma.com</span>
-              <span>↗</span>
+              <span><ArrowUpRight /></span>
             </div>
             <Image
               src="/images/magnolia1.png"
@@ -182,7 +183,7 @@ export default function Home() {
           <p>Start with a custom website or improve the site you already have. Design shapes how your business looks and communicates; development makes the pages, forms, and navigation work.</p>
         </div>
         <div className="service-catalog">
-          {websiteServices.map(([title, description, label, anchor]) => <article key={title}><h3><Link href={`/services/website-design${anchor}`}>{title}</Link></h3><p>{description}</p><Link className="text-link" href={`/services/website-design${anchor}`}>{label} ↗</Link></article>)}
+          {websiteServices.map(([title, description, label, anchor]) => <article key={title}><h3><Link href={`/services/website-design${anchor}`}>{title}</Link></h3><p>{description}</p><Link className="text-link" href={`/services/website-design${anchor}`}><ArrowText>{label}</ArrowText></Link></article>)}
         </div>
         <p className="service-intro">Support your website after launch with <Link href="/services/local-seo">local SEO</Link> and <Link href="/services/website-care">website maintenance</Link>. For a connected website and inquiry workflow, explore the <Link href="/services/business-growth-system">Business Growth System</Link>.</p>
       </section>
@@ -202,7 +203,7 @@ export default function Home() {
           <p>The Sip Web Studio designs professional, mobile-friendly websites for small businesses in Jackson, Madison, Ridgeland, Brandon, Flowood, Pearl, Clinton, and surrounding Mississippi communities.</p>
         </div>
         <p>A contractor’s website needs to explain the work offered, show real project photos, and help homeowners request an estimate. A professional services website needs clear service descriptions and a direct consultation path. We plan the pages around your customers, your actual service area, and the information they need before getting in touch.</p>
-        <Link className="text-link" href="/work/magnolia-mergers-acquisitions">See our Mississippi website design case study ↗</Link>
+        <Link className="text-link" href="/work/magnolia-mergers-acquisitions"><ArrowText>See our Mississippi website design case study</ArrowText></Link>
       </section>
 
       <div className="service-strip">
@@ -234,14 +235,14 @@ export default function Home() {
               <ul className="home-service-links">
                 {slugs.map(slug => {
                   const service = services.find(item => item.slug === slug);
-                  return <li key={slug}><Link href={serviceHref(slug)}>{service.title} ↗</Link></li>;
+                  return <li key={slug}><Link href={serviceHref(slug)}><ArrowText>{service.title}</ArrowText></Link></li>;
                 })}
               </ul>
             </article>
           ))}
         </div>
       </section>
-      <section className="quick-start section wrap"><div className="section-heading"><div><p className="eyebrow">Included with your plan</p><h2>One fee.<br /><em>The work around it.</em></h2></div><p>Monthly plans are Essential at $45/mo, Dedicated at $65/mo, and Priority at $85/mo. CRM setup, local search support, and website care are available with those plans. There is no setup fee, no long-term contract, cancel anytime; site export available on request.</p></div><div className="pricing-grid">{[["CRM setup", "Included", "Salesforce, HubSpot, and the CRM you already use, connected from the monthly plans.", "crm-integrations"], ["Local SEO", "Included", "Google Business Profile setup on every plan. Monthly search and listing upkeep on Dedicated and Priority.", "local-seo"], ["Website care", "Included", "Hosting, changes, and support on Essential, Dedicated, and Priority.", "website-care"]].map(([title, price, description, slug]) => <article key={title}><p className="eyebrow">With the monthly plans</p><h3>{title}</h3><p className="price">{price}</p><p>{description}</p><div className="actions"><Link className="text-link" href={`/services/${slug}`}>See what’s included ↗</Link></div></article>)}</div><p className="small service-intro">Google Business Profile setup is included on every plan. Monthly upkeep for speed, SEO, and your Google listing is included on Dedicated and Priority. <Link className="text-link" href="/services">Browse all services, including reviews, booking, and automation ↗</Link></p></section>
+      <section className="quick-start section wrap"><div className="section-heading"><div><p className="eyebrow">Included with your plan</p><h2>One fee.<br /><em>The work around it.</em></h2></div><p>Monthly plans are Essential at $45/mo, Dedicated at $65/mo, and Priority at $85/mo. CRM setup, local search support, and website care are available with those plans. There is no setup fee, no long-term contract, cancel anytime; site export available on request.</p></div><div className="pricing-grid">{[["CRM setup", "Included", "Salesforce, HubSpot, and the CRM you already use, connected from the monthly plans.", "crm-integrations"], ["Local SEO", "Included", "Google Business Profile setup on every plan. Monthly search and listing upkeep on Dedicated and Priority.", "local-seo"], ["Website care", "Included", "Hosting, changes, and support on Essential, Dedicated, and Priority.", "website-care"]].map(([title, price, description, slug]) => <article key={title}><p className="eyebrow">With the monthly plans</p><h3>{title}</h3><p className="price">{price}</p><p>{description}</p><div className="actions"><Link className="text-link" href={`/services/${slug}`}><ArrowText>See what’s included</ArrowText></Link></div></article>)}</div><p className="small service-intro">Google Business Profile setup is included on every plan. Monthly upkeep for speed, SEO, and your Google listing is included on Dedicated and Priority. <Link className="text-link" href="/services"><ArrowText>Browse all services, including reviews, booking, and automation</ArrowText></Link></p></section>
       <section id="portfolio" className="work-section section">
         <div className="wrap">
           <div className="section-heading">
@@ -277,7 +278,7 @@ export default function Home() {
               <p>Custom website design & development</p>
             </div>
             <Link className="button" href="/work/magnolia-mergers-acquisitions">
-              Read the case study ↗
+              <ArrowText>Read the case study</ArrowText>
             </Link>
           </div>
           <div className="example-showcase">
@@ -325,7 +326,7 @@ export default function Home() {
                       rel="noopener noreferrer"
                       aria-label={`Explore ${site.name} example website (opens in a new tab)`}
                     >
-                      Explore the example ↗
+                      <ArrowText>Explore the example</ArrowText>
                     </a>
                   </div>
                 </article>
@@ -360,7 +361,7 @@ export default function Home() {
           </p>
           <p>That work can include a customer-facing website, a connection between your business tools, a custom application, or a reporting dashboard. We agree on deliverables, access, testing, and handoff before building so you know what your project includes.</p>
           <a className="text-link" href="#contact">
-            Let’s get acquainted ↗
+            <ArrowText>Let’s get acquainted</ArrowText>
           </a>
         </div>
       </section>
@@ -449,10 +450,10 @@ export default function Home() {
                   ))}
                 </ul>
                 <a className="button" href="#contact">
-                  Request a free growth review ↗
+                  <ArrowText>Request a free growth review</ArrowText>
                 </a>
                 <Link className="text-link package-details" href={plan.href}>
-                  Read the full package details ↗
+                  <ArrowText>Read the full package details</ArrowText>
                 </Link>
               </article>
             ))}
@@ -466,7 +467,7 @@ export default function Home() {
               </p>
             </div>
             <Link className="text-link" href="/services/website-care">
-              See what’s included ↗
+              <ArrowText>See what’s included</ArrowText>
             </Link>
           </div>
         </div>
@@ -515,7 +516,7 @@ export default function Home() {
               className="text-link email-link"
               href="mailto:wes@thesipwebstudio.com"
             >
-              wes@thesipwebstudio.com ↗
+              <ArrowText>wes@thesipwebstudio.com</ArrowText>
             </a>
             <BusinessContact />
             <p className="small">Serving Jackson, Mississippi & beyond.</p>

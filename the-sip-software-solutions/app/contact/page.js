@@ -4,6 +4,7 @@ import FaqJsonLd from "../FaqJsonLd";
 import { googleMapsUrl, googleReviewUrl, formatOpeningHours } from "../googleListing";
 import { websiteCostAnswer } from "../plans";
 import { socialMetadata } from "../socialMetadata";
+import { ArrowText } from "@/components/ArrowIcons";
 
 export const metadata = socialMetadata({
   path: "/contact",
@@ -41,10 +42,10 @@ export default function Contact() {
             <h1>Let’s plan <br /><em>your next step.</em></h1>
             <p>Tell me about your business, current website, and what you want to improve. I’ll suggest a practical scope with no obligation to buy.</p>
             <p>Serving Jackson, Ridgeland, Madison, Flowood, Brandon, Pearl, and Clinton, Mississippi.</p>
-            <a className="text-link email-link" href="mailto:wes@thesipwebstudio.com">wes@thesipwebstudio.com ↗</a>
+            <a className="text-link email-link" href="mailto:wes@thesipwebstudio.com"><ArrowText>wes@thesipwebstudio.com</ArrowText></a>
             <BusinessContact />
             <p>Open {hours}.</p>
-            <p><a className="text-link" href={googleMapsUrl} target="_blank" rel="noopener">Find us on Google ↗</a> · <a className="text-link" href={googleReviewUrl} target="_blank" rel="noopener">Review us on Google ↗</a></p>
+            <p><a className="text-link" href={googleMapsUrl} target="_blank" rel="noopener"><ArrowText>Find us on Google</ArrowText></a> · <a className="text-link" href={googleReviewUrl} target="_blank" rel="noopener"><ArrowText>Review us on Google</ArrowText></a></p>
             <p>For a website project, include your service area, page needs, timeline, and a link to your current site if you have one.</p>
           </div>
           <ContactForm />

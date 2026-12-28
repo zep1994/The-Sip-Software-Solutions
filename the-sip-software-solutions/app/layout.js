@@ -4,6 +4,7 @@ import { googleMapsUrl, googleProfileUrl, googleReviewUrl, openingHoursSpecifica
 import { planOffers } from "./plans";
 import "./globals.css";
 import Link from "next/link";
+import { ArrowText } from "@/components/ArrowIcons";
 
 export const metadata = {
   metadataBase: new URL("https://thesipwebstudio.com"),
@@ -138,7 +139,7 @@ export default function RootLayout({ children }) {
               <Link href="/about">About</Link>
               <Link href="/#pricing">Pricing</Link>
               <Link className="nav-cta" href="/contact">
-                Free growth review ↗
+                <ArrowText>Free growth review</ArrowText>
               </Link>
             </nav>
           </div>
@@ -150,7 +151,7 @@ export default function RootLayout({ children }) {
           </Link>
           <p>Web design and development for Jackson and surrounding Mississippi communities.<br /><Link href="/services/website-design">Website design</Link> · <Link href="/services/local-seo">Local SEO</Link> · <Link href="/services/crm-integrations">CRM integration</Link> · <Link href="/services/business-automation">Automation</Link> · <Link href="/services/custom-business-systems">Custom software</Link> · <Link href="/services/reporting-dashboards">Reporting dashboards</Link><br /><Link href="/about">About Wes</Link> · <Link href="/contact">Contact</Link> · Areas we serve: <Link href="/web-design-ridgeland-ms">Ridgeland</Link> · <Link href="/web-design-madison-ms">Madison</Link> · <Link href="/web-design-brandon-ms">Brandon</Link> · <Link href="/web-design-flowood-ms">Flowood</Link><br /><Link href="/services">All services</Link> · <Link href="/services/google-business-profile#disclosure">Google profile disclosure</Link></p>
           <BusinessContact />
-          <p><a href={googleMapsUrl} target="_blank" rel="noopener">Find us on Google ↗</a> · <a href={googleReviewUrl} target="_blank" rel="noopener">Review us on Google ↗</a></p>
+          <p><a href={googleMapsUrl} target="_blank" rel="noopener"><ArrowText>Find us on Google</ArrowText></a> · <a href={googleReviewUrl} target="_blank" rel="noopener"><ArrowText>Review us on Google</ArrowText></a></p>
           <p>© {new Date().getFullYear()} The Sip Web Studio</p>
         </footer>
         <script

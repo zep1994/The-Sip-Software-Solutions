@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { socialMetadata } from "../socialMetadata";
+import { ArrowText } from "@/components/ArrowIcons";
 
 const title = "About Wes Matlock | Jackson, MS | The Sip Web Studio";
 const description = "Meet Wes Matlock, founder of The Sip Web Studio in Jackson, MS. He builds websites for Jackson-area businesses and works with you directly.";
@@ -68,7 +69,7 @@ export default function About() {
           </div>
         </div>
       </div>
-      <Link className="button about-cta" href="/contact">Tell me about your project ↗</Link>
+      <Link className="button about-cta" href="/contact"><ArrowText>Tell me about your project</ArrowText></Link>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(person).replace(/</g, "\\u003c") }}
